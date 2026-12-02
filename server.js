@@ -396,7 +396,19 @@ const server = http.createServer(async (req, res) => {
     }
 
     // --- STATIC FILES SERVING ---
-    let sanitizePath = path.normalize(pathname).replace(/^(\.\.[\/\\])+/, '');
+    const PAGE_ROUTES = {
+        '/': 'index.html',
+        '/agencies': 'agencies.html',
+        '/ca-firms': 'ca-firms.html',
+        '/construction': 'construction.html',
+        '/schools-clinics': 'schools-clinics.html'
+    };
+
+    const normalizedPath = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+    let sanitizePath = PAGE_ROUTES[normalizedPath]
+        ? '/' + PAGE_ROUTES[normalizedPath]
+        : path.normalize(pathname).replace(/^(\.\.[\/\\])+/, '');
+
     if (sanitizePath === '/' || sanitizePath === '\\') {
         sanitizePath = '/index.html';
     }

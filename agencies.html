@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVA for Agencies - Client Tasks, QC Handovers &amp; Deadlines in One Place</title>
+    <meta name="description" content="Every client task and every deadline on one simple board. Stop chasing your agency team on WhatsApp with TVA at one flat price in INR.">
+
+    <!-- Google Fonts (Geist, Geist Mono, Instrument Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- Favicon & CSS -->
+    <link rel="icon" type="image/png" href="/tva-logo.png">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="/" class="logo">
+                <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                <span class="logo-tag">SaaS v2.4</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li class="nav-dropdown">
+                    <button type="button" class="nav-dropdown-trigger"><i class="fa-solid fa-layer-group" style="color:#2563eb;"></i> Industries <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="nav-dropdown-menu">
+                        <a href="/agencies" class="nav-dropdown-item active">
+                            <div class="nav-dropdown-icon" style="background:#eff6ff;color:#2563eb;"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Agencies</strong>
+                                <span>Creative, digital, web &amp; client retainer teams</span>
+                            </div>
+                        </a>
+                        <a href="/ca-firms" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>CA &amp; CS Firms</strong>
+                                <span>GST, ITR, TDS, ROC/MCA filings &amp; audits</span>
+                            </div>
+                        </a>
+                        <a href="/construction" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-helmet-safety"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Construction &amp; Sites</strong>
+                                <span>Site checklists, photo logs &amp; field supervision</span>
+                            </div>
+                        </a>
+                        <a href="/schools-clinics" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-hospital-user"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Schools &amp; Clinics</strong>
+                                <span>Daily staff duties, OPD/lab &amp; campus routines</span>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li><a href="#workflows">Agency Workflows</a></li>
+                <li><a href="#blueprint">5-Min Setup</a></li>
+                <li><a href="/#pricing">Pricing (&#8377;)</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button onclick="openOrgRegisterModal()" class="btn btn-primary" style="padding:9px 16px;font-size:13px;white-space:nowrap;"><i class="fa-solid fa-building-user"></i> Start Free Org</button>
+                <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Industry Hero -->
+        <section class="ind-hero">
+            <div class="container ind-hero-grid">
+                <div class="ind-hero-copy">
+                    <div class="badge"><i class="fa-solid fa-bullhorn"></i> TVA FOR CREATIVE, DIGITAL &amp; WEB AGENCIES</div>
+                    <h1 class="ind-hero-title">Every client task and every deadline on <em class="serif-accent">one simple board.</em></h1>
+                    <p class="ind-hero-subtitle">Stop chasing your team on WhatsApp. Assign, track and get updates in one place, at one flat price for the whole team.</p>
+
+                    <div class="ind-hero-bullets">
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-folder-tree"></i> Client-Wise Boards</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-share-nodes"></i> Design &rarr; QC Handover</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-indian-rupee-sign"></i> Flat &#8377; Team Pricing</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-award"></i> Reliability Score 0&ndash;1000</span>
+                    </div>
+
+                    <div class="ind-hero-actions">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-building-user"></i> Create Free Agency Org</button>
+                        <button onclick="window.open('https://app.tvatask.com', '_blank')" class="btn btn-secondary"><i class="fa-solid fa-globe"></i> Live Web App</button>
+                        <button onclick="triggerDownloadModal('apk')" class="btn btn-secondary"><i class="fa-brands fa-android"></i> Android .APK</button>
+                    </div>
+                    <p class="ind-hero-note"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Free forever up to 10 team members &middot; Set up in 5 minutes &middot; Also available on Windows (.EXE)</p>
+                </div>
+
+                <!-- Live Agency Workspace Mockup -->
+                <div class="ind-mockup">
+                    <div class="ind-mockup-bar">
+                        <div class="ind-mockup-dots">
+                            <span style="background:#ef4444;"></span>
+                            <span style="background:#f59e0b;"></span>
+                            <span style="background:#10b981;"></span>
+                        </div>
+                        <span>app.tvatask.com &middot; Agency Command</span>
+                    </div>
+                    <div class="ind-mockup-body">
+                        <div class="ind-mockup-kpis">
+                            <div class="ind-mockup-kpi">
+                                <span>Active Clients</span>
+                                <strong>14 Boards</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Team Reliability</span>
+                                <strong style="color:#059669;">874 / 1000</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Blocker Radar</span>
+                                <strong style="color:#d97706;">1 Pending</strong>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-list">
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>Festive Reel Pack &mdash; UrbanKraft D2C</strong>
+                                    <small>Assignees: Riya (Editor) + Aman (Copy) &middot; Verified by Account Lead</small>
+                                </div>
+                                <span class="ind-task-pill pill-green">Verified</span>
+                            </div>
+
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>Shopify Checkout Speed &amp; Meta Pixel QA</strong>
+                                    <small>Forwarded: Dev Team &rarr; Testing Queue &middot; Due Today 5:00 PM</small>
+                                </div>
+                                <span class="ind-task-pill pill-blue">In QC</span>
+                            </div>
+
+                            <div class="ind-task-row is-blocked">
+                                <div class="ind-task-main">
+                                    <strong>Q4 Campaign Creative Deck &mdash; Apex Realty</strong>
+                                    <small><i class="fa-solid fa-triangle-exclamation" style="color:#ea580c;"></i> Blocked Flag: Waiting for client pricing sheet PDF</small>
+                                </div>
+                                <span class="ind-task-pill pill-amber">Blocked</span>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-foot">
+                            <span><i class="fa-solid fa-arrows-spin" style="color:#2563eb;"></i> Daily 9:30 AM Ad Spend Routine Active</span>
+                            <strong>Zero Per-Seat Tax</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Strip -->
+        <section class="ind-trust-bar">
+            <div class="container ind-trust-grid">
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-users"></i>
+                    <div>
+                        <strong>Multi-Assignee Deliverables</strong>
+                        <span>Copy, Design &amp; Ads on 1 task</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <div>
+                        <strong>&lt;24h &amp; &lt;4h Deadline Radar</strong>
+                        <span>Spot slippage before client calls</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-microphone"></i>
+                    <div>
+                        <strong>Hindi &amp; English Voice AI</strong>
+                        <span>Create client tasks on the move</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                    <div>
+                        <strong>Flat Team Plans in &#8377;</strong>
+                        <span>No dollar per-user surprises</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Old Way vs TVA -->
+        <section class="ind-pain-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-arrows-left-right"></i> Why Agencies Switch to TVA</div>
+                    <h2 class="section-title">No More &ldquo;Status Kya Hai?&rdquo; on <em class="serif-accent">WhatsApp Groups</em></h2>
+                    <p class="section-desc">Keep client briefs, asset handovers, internal QA, and recurring retainer checkups clean and accountable across every account.</p>
+                </div>
+
+                <div class="ind-pain-grid">
+                    <div class="ind-compare-card">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-xmark" style="color:#ef4444;"></i> Running an Agency on Chats &amp; Sheets</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Creative briefs, revision feedback, and Canva/Figma links get buried in 200+ WhatsApp messages.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Account managers waste 1&ndash;2 hours daily calling designers and devs for manual updates.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> When a client misses sending an asset, nobody flags the delay until the deadline already slips.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Foreign PM tools charge $10&ndash;$15 per user every month &mdash; punishing you for hiring interns and freelancers.</li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-compare-card is-tva">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Running Your Agency on TVA</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Every client has an organized project board with multi-assignee deliverables, attachments, and focused task chat.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Designers forward work cleanly to QA/Testing with handover notes; managers Verify or Unverify with 1 click.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Smart Escalation nudges at &lt;24h and &lt;4h plus &ldquo;I am Blocked&rdquo; flags highlight client-side bottlenecks immediately.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Flat INR team pricing &mdash; free forever for teams up to 10 members.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6 Agency Workflows -->
+        <section id="workflows" class="ind-workflows-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-gears"></i> Built-In Agency Workflows</div>
+                    <h2 class="section-title">Everything an Agency Needs to Deliver <em class="serif-accent">On Time</em></h2>
+                    <p class="section-desc">Every workflow below uses live capabilities built directly inside TVA today across Web, Windows (.EXE), and Android (.APK).</p>
+                </div>
+
+                <div class="ind-workflows-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-folder-open"></i></div>
+                        <h3>Client-Wise Retainer Boards</h3>
+                        <p>Create dedicated project folders per client. Assign copywriters, designers, video editors, and media buyers jointly on a single deliverable so everyone shares the exact brief and deadline.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-list-check"></i></div>
+                        <h3>Creative QC &amp; Handover Forwarding</h3>
+                        <p>Forward finished work cleanly to QC Leads or Account Managers with handover comments. Leads can Verify finished deliverables or Unverify with revision feedback.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-arrows-spin"></i></div>
+                        <h3>Recurring Retainer Schedules</h3>
+                        <p>Automate recurring agency chores: morning ad-budget &amp; ROAS checks, Monday content calendar drops, weekly SEO health checks, and 1st-of-month client PDF reporting.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3>Client Blocker &amp; Risk Radar</h3>
+                        <p>If a task awaits client feedback, OTP, or raw footage, team members mark &ldquo;I am Blocked&rdquo; with the exact reason. Escalation alerts trigger &lt;24h and &lt;4h before due time.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+                        <h3>Voice AI Briefs in Hindi &amp; English</h3>
+                        <p>Coming out of a client call? Speak naturally in English, Hindi, or Hinglish and TVA&rsquo;s Whisper + AI parser converts your voice note into a structured task with assignees and due dates.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-award"></i></div>
+                        <h3>TVA Reliability Score &amp; Excel Logs</h3>
+                        <p>See every team member&rsquo;s Reliability Score (0&ndash;1000) based on on-time verified delivery, and export 5-way filtered client delivery reports to Excel (.xlsx) before retainer renewals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5-Min Blueprint & Role Matrix -->
+        <section id="blueprint" class="ind-blueprint-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-stopwatch"></i> Ready in 5 Minutes</div>
+                    <h2 class="section-title">How to Structure Your Agency Inside <em class="serif-accent">TVA</em></h2>
+                    <p class="section-desc">Copy this clean 3-step blueprint when you spin up your organization.</p>
+                </div>
+
+                <div class="ind-blueprint-grid">
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 1 &middot; PROJECT FOLDERS</span>
+                        <h3>1 Project per Client Retainer</h3>
+                        <p>Separate work cleanly so creatives never mix client assets across accounts.</p>
+                        <ul class="ind-template-list">
+                            <li><span>UrbanKraft &mdash; Social &amp; Ads</span> <span class="mono-tag">Retainer</span></li>
+                            <li><span>Apex Realty &mdash; Lead Gen</span> <span class="mono-tag">Performance</span></li>
+                            <li><span>Nova Skin &mdash; Website Revamp</span> <span class="mono-tag">Web Sprint</span></li>
+                            <li><span>Agency Internal &amp; New Pitches</span> <span class="mono-tag">Internal</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 2 &middot; DAILY ROUTINES</span>
+                        <h3>Automate Repeat Checklists</h3>
+                        <p>Set schedule rules once and TVA generates fresh daily/weekly tasks automatically.</p>
+                        <ul class="ind-template-list">
+                            <li><span>9:30 AM Meta &amp; Google Ads Check</span> <span class="mono-tag">Mon&ndash;Sat</span></li>
+                            <li><span>11:00 AM Comment &amp; DM Moderation</span> <span class="mono-tag">Daily</span></li>
+                            <li><span>Mon 10:00 AM Reel Shoot Lineup</span> <span class="mono-tag">Weekly</span></li>
+                            <li><span>Fri 4:00 PM Weekly Client KPIs</span> <span class="mono-tag">Weekly</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 3 &middot; ATTACH &amp; CHAT</span>
+                        <h3>Keep Revisions in One Thread</h3>
+                        <p>Replace scattered chat screenshots with in-task proof, timers, and approvals.</p>
+                        <ul class="ind-template-list">
+                            <li><span>Attach PDF Briefs &amp; Design Proofs</span> <span class="mono-tag">In-Task</span></li>
+                            <li><span>Task Timer &amp; Custom Reminders</span> <span class="mono-tag">Built-In</span></li>
+                            <li><span>Forward: Design &rarr; Account QA</span> <span class="mono-tag">Tracked</span></li>
+                            <li><span>Export Client Delivery Sheet</span> <span class="mono-tag">.XLSX</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ind-role-grid">
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Admin Tier</div>
+                        <h4>Agency Founder / Director</h4>
+                        <p>Full visibility across all client boards, TVA Reliability Score leaderboard (0&ndash;1000), overdue blocker alerts, and org-wide multi-filter Excel exports.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Manager Tier</div>
+                        <h4>Account / Creative / Tech Lead</h4>
+                        <p>Assign tasks to multiple specialists, review forwarded QC handovers, Verify or Unverify deliverables, and download project-scoped client reports.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Staff Tier</div>
+                        <h4>Designers, Editors, Copy &amp; Devs</h4>
+                        <p>Clean focus view showing today&rsquo;s deadlines, routine tasks, task chat, 1-tap &ldquo;I am Blocked&rdquo; button, and personal Reliability Score in Profile.</p>
+                    </div>
+                </div>
+
+                <!-- Flat INR Pricing Callout -->
+                <div class="ind-pricing-banner">
+                    <div class="ind-pricing-copy">
+                        <h3>One Flat Price for Your Whole Agency in &#8377;</h3>
+                        <p>Start free forever with up to 10 team members. Scale to 25 members on Pro (&#8377;2,999/mo) or unlimited enterprise operations without per-seat dollar billing.</p>
+                        <div class="ind-pricing-pills">
+                            <span><i class="fa-solid fa-check"></i> Free Forever (10 Users)</span>
+                            <span><i class="fa-solid fa-check"></i> Simple Flat &#8377; Team Pricing</span>
+                            <span><i class="fa-solid fa-check"></i> Web + Windows .EXE + Android .APK</span>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Get Your Org Free</button>
+                        <a href="/#pricing" class="btn btn-secondary"><i class="fa-solid fa-tags"></i> See Full Plans</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-circle-question"></i> Agency FAQ</div>
+                    <h2 class="section-title">Questions Agency Founders <em class="serif-accent">Ask Us</em></h2>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">How quickly can we migrate from WhatsApp &amp; Excel? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Less than 5 minutes. Register your organization, create one project per active client, add your team members, and assign today&rsquo;s tasks immediately.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can multiple specialists work on one campaign task? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes! TVA natively supports multi-assignee tasks (e.g., Copywriter + Designer + Performance Marketer on one ad launch) with a shared group chat thread inside that task.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How do account managers check quality before sending work to clients? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Creators can forward tasks into a Testing / QC stage with handover notes, and Account Managers use Verify or Unverify sign-off so unreviewed work never slips out.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Do we really pay one flat INR price instead of per-seat USD billing? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes. Starter is Free Forever up to 10 team members, and Pro covers up to 25 users at a flat &#8377;2,999/month &mdash; with zero foreign-currency markups.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Industries Switcher -->
+        <section class="ind-switcher-section">
+            <div class="container">
+                <div class="section-header" style="margin-bottom:0;">
+                    <div class="badge"><i class="fa-solid fa-compass"></i> Explore Other Fields</div>
+                    <h2 class="section-title" style="font-size:32px;">Built for Every Type of <em class="serif-accent">Indian Team</em></h2>
+                </div>
+                <div class="ind-switcher-grid">
+                    <a href="/agencies" class="ind-switcher-card active">
+                        <strong><i class="fa-solid fa-bullhorn" style="color:#2563eb;"></i> Agencies</strong>
+                        <span>Client boards, QC handovers &amp; flat team pricing</span>
+                    </a>
+                    <a href="/ca-firms" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-file-invoice-dollar" style="color:#4f46e5;"></i> CA &amp; CS Firms</strong>
+                        <span>GST, ITR, TDS &amp; ROC templates + client tracking</span>
+                    </a>
+                    <a href="/construction" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-helmet-safety" style="color:#ea580c;"></i> Construction</strong>
+                        <span>Site checklists, photo proof &amp; supervisor logs</span>
+                    </a>
+                    <a href="/schools-clinics" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-hospital-user" style="color:#059669;"></i> Schools &amp; Clinics</strong>
+                        <span>Daily staff duties in Hindi &amp; English without registers</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo" style="margin-bottom: 12px; display: inline-block;">
+                        <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                    </a>
+                    <p>Next-generation SaaS platform for project management, daily routine automation, and enterprise team orchestration.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="/#features">Features</a></li>
+                        <li><a href="/#downloads">Download .EXE</a></li>
+                        <li><a href="/#downloads">Download .APK</a></li>
+                        <li><a href="/#pricing">Pricing Plans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="/agencies">Agencies</a></li>
+                        <li><a href="/ca-firms">CA &amp; CS Firms</a></li>
+                        <li><a href="/construction">Construction</a></li>
+                        <li><a href="/schools-clinics">Schools &amp; Clinics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ &amp; Docs</a></li>
+                        <li><a href="https://app.tvatask.com" target="_blank"><i class="fa-solid fa-globe"></i> Live Web App</a></li>
+                        <li><a href="javascript:void(0)" onclick="showCustomAlert('Release Notes', 'TVA Version 2.4.0 Features:\n• Admin Multi-Filter Custom Excel Generator\n• Manager Project-Scoped Report Exporting\n• Multi-tenant Organization Architecture\n• AI Task Assistant with Voice (Groq Whisper)\n• Automated Daily Routine Schedules\n• Native Windows (.EXE) &amp; Android (.APK) Support', 'info')"><i class="fa-solid fa-code-branch"></i> Release Notes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="mailto:help@tvatask.com"><i class="fa-solid fa-envelope"></i> help@tvatask.com</a></li>
+                        <li><a href="tel:+917016054709"><i class="fa-solid fa-phone"></i> +91 70160 54709</a></li>
+                        <li><a href="javascript:void(0)" onclick="openPrivacyModal()"><i class="fa-solid fa-shield-halved"></i> Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" onclick="openTermsModal()"><i class="fa-solid fa-file-contract"></i> Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TVA SaaS Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download Trigger Modal -->
+    <div class="modal-overlay" id="download-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div style="font-size: 40px; margin-bottom: 12px; color: #2563eb;"><i class="fa-solid fa-box-open"></i></div>
+            <h3 id="modal-platform-title" style="margin-bottom: 8px;">TVA Installer</h3>
+            <p id="modal-platform-desc" style="font-size: 14px; color: #64748b; margin-bottom: 24px;">Preparing package for download...</p>
+            <button id="confirm-download-btn" class="btn btn-primary" style="width: 100%;">
+                <i class="fa-solid fa-download"></i> Start Download
+            </button>
+        </div>
+    </div>
+
+    <!-- 1. ORGANIZATION REGISTRATION MODAL (2 SECTIONS) -->
+    <div class="modal-overlay" id="org-register-modal">
+        <div class="modal-content modal-lg">
+            <button class="modal-close" onclick="closeOrgRegisterModal()">&times;</button>
+
+            <div class="modal-header-badge">
+                <i class="fa-solid fa-building-user"></i> Organization Onboarding
+            </div>
+            <h3 style="margin-bottom: 6px; font-size: 22px;">Get Your Own Organization</h3>
+            <p style="font-size: 13.5px; color: #64748b; margin-bottom: 20px;">Complete 2 simple sections to automatically provision your organization &amp; admin account.</p>
+
+            <div class="form-stepper">
+                <div class="step-item active" id="step-indicator-1">
+                    <div class="step-num">1</div>
+                    <span>Personal Info</span>
+                </div>
+                <div class="step-line" id="step-line-1"></div>
+                <div class="step-item" id="step-indicator-2">
+                    <div class="step-num">2</div>
+                    <span>Organization &amp; Admin</span>
+                </div>
+            </div>
+
+            <form id="org-register-form" onsubmit="handleOrgRegisterSubmit(event)">
+                <div class="form-section active" id="form-section-1">
+                    <div class="section-title-sm"><i class="fa-solid fa-user"></i> Section 1: Administrator Personal Information</div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name <span class="required">*</span></label>
+                            <input type="text" id="reg-fname" class="form-control" placeholder="e.g. Rahul" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name <span class="required">*</span></label>
+                            <input type="text" id="reg-lname" class="form-control" placeholder="e.g. Sharma" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Work Email Address <span class="required">*</span></label>
+                            <input type="email" id="reg-email" class="form-control" placeholder="rahul@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Mobile / Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="reg-phone" class="form-control" placeholder="+91 9876543210" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Designation / Role in Company <span class="required">*</span></label>
+                        <input type="text" id="reg-designation" class="form-control" placeholder="e.g. Agency Founder / Account Director" required>
+                    </div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="closeOrgRegisterModal()">Cancel</button>
+                        <button type="button" class="btn btn-primary" onclick="goToStep(2)">
+                            Next: Organization Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-section" id="form-section-2">
+                    <div class="section-title-sm"><i class="fa-solid fa-building"></i> Section 2: Organization &amp; Admin Credentials</div>
+                    <div class="form-group">
+                        <label>Organization / Agency Name <span class="required">*</span></label>
+                        <input type="text" id="reg-orgname" class="form-control" placeholder="e.g. Spark Digital Agency" oninput="updateAdminSuggestion()" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Organization Admin ID (Email/Username) <span class="required">*</span></label>
+                        <input type="text" id="reg-adminid" class="form-control" placeholder="e.g. admin@sparkdigital" required>
+                        <div class="suggestion-hint" id="adminid-suggestion">
+                            <i class="fa-solid fa-lightbulb" style="color:#f59e0b;"></i> Suggestion: Add <strong>@companyname</strong> (e.g., <span id="suggested-format">admin@company</span>)
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Admin Account Password <span class="required">*</span></label>
+                            <input type="password" id="reg-password" class="form-control" placeholder="••••••••" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Confirm Password <span class="required">*</span></label>
+                            <input type="password" id="reg-cpassword" class="form-control" placeholder="••••••••" required>
+                        </div>
+                    </div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="goToStep(1)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                        <button type="submit" id="btn-submit-org" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i> Register &amp; Create Organization
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. CUSTOM USER-FRIENDLY ALERT POPUP MODAL -->
+    <div class="modal-overlay" id="custom-alert-modal" style="z-index: 2000;">
+        <div class="modal-content modal-sm" style="text-align: center;">
+            <div id="alert-icon" style="font-size: 48px; margin-bottom: 12px; color: #ef4444;"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <h3 id="alert-title" style="margin-bottom: 8px; font-size: 20px;">Notice</h3>
+            <p id="alert-message" style="font-size: 14px; color: #475569; margin-bottom: 24px; line-height: 1.6;">Something went wrong.</p>
+            <button class="btn btn-primary" onclick="closeCustomAlert()" style="width: 100%;">
+                <i class="fa-solid fa-check"></i> Understood
+            </button>
+        </div>
+    </div>
+
+    <!-- 3. SUCCESS CELEBRATION MODAL -->
+    <div class="modal-overlay" id="org-success-modal" style="z-index: 1900;">
+        <div class="modal-content modal-md" style="text-align: center;">
+            <div style="font-size: 56px; margin-bottom: 12px; color: #10b981;"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 style="margin-bottom: 6px; font-size: 24px; color: #0f172a;">Organization Provisioned!</h3>
+            <p style="font-size: 14px; color: #64748b; margin-bottom: 20px;">Your dedicated organization tenant and admin account are ready.</p>
+            <div class="success-details-card">
+                <div class="succ-row"><span>Organization Name:</span> <strong id="succ-org-name">My Company</strong></div>
+                <div class="succ-row"><span>Admin ID:</span> <strong id="succ-admin-id">admin@mycompany</strong></div>
+                <div class="succ-row"><span>Status:</span> <span class="succ-badge"><i class="fa-solid fa-circle"></i> Active &amp; Ready</span></div>
+            </div>
+            <p style="font-size: 13px; color: #475569; margin-bottom: 20px;">Launch TVA on your preferred platform to start managing projects:</p>
+            <div class="success-actions-grid">
+                <a href="https://app.tvatask.com" target="_blank" class="btn btn-primary" style="padding: 12px 18px; font-size: 14px;">
+                    <i class="fa-solid fa-globe"></i> Launch Web Platform
+                </a>
+                <button onclick="triggerDownloadModal('exe')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;">
+                    <i class="fa-brands fa-windows"></i> Windows (.EXE)
+                </button>
+                <button onclick="triggerDownloadModal('apk')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;">
+                    <i class="fa-brands fa-android"></i> Android (.APK)
+                </button>
+            </div>
+            <button onclick="closeOrgSuccessModal()" class="btn-text-close">Close Window</button>
+        </div>
+    </div>
+
+    <!-- 4. PRIVACY POLICY MODAL -->
+    <div class="modal-overlay" id="privacy-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closePrivacyModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div>
+                    <h3>Privacy Policy</h3>
+                    <p class="legal-badge"><i class="fa-solid fa-shield-halved"></i> TVA SaaS Platform</p>
+                </div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section">
+                    <h4>1. Information We Collect</h4>
+                    <p>When you register an organization or use the TVA Task &amp; Project Management SaaS platform, we collect account details, task &amp; project data, routine logs, and security audit logs strictly to deliver platform services.</p>
+                </section>
+                <section class="legal-section">
+                    <h4>2. Multi-Tenant Isolation &amp; Security</h4>
+                    <p>Each organization runs with isolated tenant scoping, Bcrypt password hashing, and Role-Based Access Control (Admin, Manager, Employee). We do not sell or rent your organizational data.</p>
+                </section>
+                <section class="legal-section">
+                    <h4>3. Contact Us</h4>
+                    <div class="legal-contact-card">
+                        <div><i class="fa-solid fa-building"></i> <strong>TVA SaaS Support</strong></div>
+                        <div><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:help@tvatask.com">help@tvatask.com</a></div>
+                        <div><i class="fa-solid fa-phone"></i> Phone: +91 70160 54709</div>
+                    </div>
+                </section>
+            </div>
+            <div class="legal-modal-footer">
+                <button class="btn btn-primary" onclick="closePrivacyModal()"><i class="fa-solid fa-check"></i> I Understand &amp; Agree</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. TERMS OF SERVICE MODAL -->
+    <div class="modal-overlay" id="terms-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closeTermsModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon" style="background: rgba(99, 102, 241, 0.1); color: #6366f1;"><i class="fa-solid fa-file-contract"></i></div>
+                <div>
+                    <h3>Terms of Service</h3>
+                    <p class="legal-badge"><i class="fa-solid fa-file-contract"></i> TVA Platform Agreement</p>
+                </div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section">
+                    <h4>1. Acceptance &amp; Subscription</h4>
+                    <p>By accessing TVA via Web, Windows (.EXE), or Android (.APK), you agree to abide by these Terms of Service across Starter, Pro, and Enterprise tiers.</p>
+                </section>
+                <section class="legal-section">
+                    <h4>2. Governing Law</h4>
+                    <p>These Terms shall be governed by and construed in accordance with the laws of India.</p>
+                </section>
+            </div>
+            <div class="legal-modal-footer">
+                <button class="btn btn-primary" onclick="closeTermsModal()"><i class="fa-solid fa-check"></i> Accept Terms</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

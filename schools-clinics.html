@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVA for Schools &amp; Clinics - Daily Staff Duties Without Paper Registers</title>
+    <meta name="description" content="Every duty assigned, every task done, without the paper register. Simple daily task tracking for staff, in Hindi or English. Set up in 5 minutes.">
+
+    <!-- Google Fonts (Geist, Geist Mono, Instrument Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- Favicon & CSS -->
+    <link rel="icon" type="image/png" href="/tva-logo.png">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="/" class="logo">
+                <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                <span class="logo-tag">SaaS v2.4</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li class="nav-dropdown">
+                    <button type="button" class="nav-dropdown-trigger"><i class="fa-solid fa-layer-group" style="color:#2563eb;"></i> Industries <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="nav-dropdown-menu">
+                        <a href="/agencies" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#eff6ff;color:#2563eb;"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Agencies</strong>
+                                <span>Creative, digital, web &amp; client retainer teams</span>
+                            </div>
+                        </a>
+                        <a href="/ca-firms" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>CA &amp; CS Firms</strong>
+                                <span>GST, ITR, TDS, ROC/MCA filings &amp; audits</span>
+                            </div>
+                        </a>
+                        <a href="/construction" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-helmet-safety"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Construction &amp; Sites</strong>
+                                <span>Site checklists, photo logs &amp; field supervision</span>
+                            </div>
+                        </a>
+                        <a href="/schools-clinics" class="nav-dropdown-item active">
+                            <div class="nav-dropdown-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-hospital-user"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Schools &amp; Clinics</strong>
+                                <span>Daily staff duties, OPD/lab &amp; campus routines</span>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li><a href="#workflows">Daily Duties</a></li>
+                <li><a href="#blueprint">5-Min Setup</a></li>
+                <li><a href="/#pricing">Pricing (&#8377;)</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button onclick="openOrgRegisterModal()" class="btn btn-primary" style="padding:9px 16px;font-size:13px;white-space:nowrap;"><i class="fa-solid fa-building-user"></i> Start Free Org</button>
+                <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Industry Hero -->
+        <section class="ind-hero">
+            <div class="container ind-hero-grid">
+                <div class="ind-hero-copy">
+                    <div class="badge"><i class="fa-solid fa-hospital-user"></i> TVA FOR SCHOOLS, COACHING &amp; CLINICS</div>
+                    <h1 class="ind-hero-title">Every duty assigned, every task done, <em class="serif-accent">without the paper register.</em></h1>
+                    <p class="ind-hero-subtitle">Simple daily task tracking for staff, in Hindi or English. Set up in 5 minutes.</p>
+
+                    <div class="ind-hero-bullets">
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-arrows-spin"></i> Daily Duty Routines</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-microphone"></i> Hindi &amp; English Voice AI</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-check-double"></i> Shift Handover Verify</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-indian-rupee-sign"></i> Flat &#8377; Pricing</span>
+                    </div>
+
+                    <div class="ind-hero-actions">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-building-user"></i> Start Free in 5 Mins</button>
+                        <button onclick="window.open('https://app.tvatask.com', '_blank')" class="btn btn-secondary"><i class="fa-solid fa-globe"></i> Live Web App</button>
+                        <button onclick="triggerDownloadModal('apk')" class="btn btn-secondary"><i class="fa-brands fa-android"></i> Android .APK</button>
+                    </div>
+                    <p class="ind-hero-note"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Free forever up to 10 staff members &middot; Zero training needed &middot; Available on Web, .EXE &amp; .APK</p>
+                </div>
+
+                <!-- Live Campus & Clinic Duty Mockup -->
+                <div class="ind-mockup">
+                    <div class="ind-mockup-bar">
+                        <div class="ind-mockup-dots">
+                            <span style="background:#ef4444;"></span>
+                            <span style="background:#f59e0b;"></span>
+                            <span style="background:#10b981;"></span>
+                        </div>
+                        <span>app.tvatask.com &middot; Campus &amp; Clinic Ops</span>
+                    </div>
+                    <div class="ind-mockup-body">
+                        <div class="ind-mockup-kpis">
+                            <div class="ind-mockup-kpi">
+                                <span>Today&rsquo;s Duties</span>
+                                <strong>32 Tasks</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Verified Done</span>
+                                <strong style="color:#059669;">29 Verified</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Urgent Alerts</span>
+                                <strong style="color:#d97706;">1 Blocked</strong>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-list">
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>Morning OPD Opening &amp; Sanitization Log</strong>
+                                    <small>Recurring Daily 8:00 AM &middot; Verified by Head Nurse</small>
+                                </div>
+                                <span class="ind-task-pill pill-green">Verified</span>
+                            </div>
+
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>Class 10 Science Lab &amp; Exam Duty Prep</strong>
+                                    <small>Assigned to 2 Staff &middot; Photo Proof &amp; Checklist Done</small>
+                                </div>
+                                <span class="ind-task-pill pill-blue">Completed</span>
+                            </div>
+
+                            <div class="ind-task-row is-blocked">
+                                <div class="ind-task-main">
+                                    <strong>Diagnostic Reagent Stock Replenishment</strong>
+                                    <small><i class="fa-solid fa-triangle-exclamation" style="color:#ea580c;"></i> Blocked Flag: Vendor delivery delayed until 3:00 PM</small>
+                                </div>
+                                <span class="ind-task-pill pill-amber">Blocked</span>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-foot">
+                            <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Hindi &amp; English Voice Task Entry</span>
+                            <strong>Paperless Checklists</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Strip -->
+        <section class="ind-trust-bar">
+            <div class="container ind-trust-grid">
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <div>
+                        <strong>Paperless Daily Routines</strong>
+                        <span>OPD, lab, classrooms &amp; transport</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                    <div>
+                        <strong>Voice AI (Hindi / English)</strong>
+                        <span>Assign duties just by speaking</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-bell"></i>
+                    <div>
+                        <strong>Timely Shift Reminders</strong>
+                        <span>Auto-nudges before duty deadlines</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-award"></i>
+                    <div>
+                        <strong>Staff Accountability Score</strong>
+                        <span>0&ndash;1000 Reliability per member</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pain vs TVA -->
+        <section class="ind-pain-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-arrows-left-right"></i> Digital Discipline in 5 Minutes</div>
+                    <h2 class="section-title">Replace Torn Paper Registers with <em class="serif-accent">Clean Accountability</em></h2>
+                    <p class="section-desc">Whether you manage a school, coaching centre, diagnostic clinic, or multi-specialty hospital, daily duties run like clockwork.</p>
+                </div>
+
+                <div class="ind-pain-grid">
+                    <div class="ind-compare-card">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-xmark" style="color:#ef4444;"></i> Paper Registers &amp; Verbal Reminders</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Handwritten morning checklists get backdated, misplaced, or signed without checking.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Principals and medical directors must personally walk every floor to confirm readiness.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Non-English staff find complex software intimidating and go back to paper or phone calls.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Broken AC, low pharmacy stock, or bus maintenance delays only come to light after complaints.</li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-compare-card is-tva">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Paperless Operations with TVA</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Daily recurring checklists land on staff phones each morning with exact timestamps and photo proof.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Coordinators, Head Nurses, or Principals Verify completed duties from anywhere in seconds.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Staff can create or update tasks using Hindi, Hinglish, or English Voice AI with zero hassle.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> One tap on &ldquo;I am Blocked&rdquo; escalates broken equipment or missing supplies immediately.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6 School & Clinic Workflows -->
+        <section id="workflows" class="ind-workflows-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-gears"></i> Built for Staff Teams</div>
+                    <h2 class="section-title">Simple Enough for <em class="serif-accent">Every Staff Member</em></h2>
+                    <p class="section-desc">Designed for schools, coaching institutes, clinics, labs, and diagnostic centres across India.</p>
+                </div>
+
+                <div class="ind-workflows-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-arrows-spin"></i></div>
+                        <h3>Automated Daily Duty Rosters</h3>
+                        <p>Schedule recurring opening, sanitization, stock count, admission follow-up, and closing tasks automatically across week days.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-microphone"></i></div>
+                        <h3>Hindi &amp; English Voice Task AI</h3>
+                        <p>Just speak: &ldquo;Lab room 2 ki machine kal 10 baje service karwana hai&rdquo; &mdash; TVA&rsquo;s Whisper Voice AI schedules and assigns it accurately.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#eff6ff;color:#2563eb;"><i class="fa-solid fa-sitemap"></i></div>
+                        <h3>Department-Wise Boards</h3>
+                        <p>Organize clear departments: OPD &amp; Reception, Nursing &amp; Pharmacy, Academic &amp; Exam Cell, Transport &amp; Housekeeping.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-check-double"></i></div>
+                        <h3>Coordinator &amp; Head Nurse Verify</h3>
+                        <p>Staff mark duties complete with notes or photos; supervisors click Verify to sign off or Unverify if follow-up is needed.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3>Maintenance &amp; Supply Blockers</h3>
+                        <p>Staff never keep problems hidden: 1 tap on &ldquo;I am Blocked&rdquo; highlights missing lab reagents, projector issues, or urgent repairs to management.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-file-excel"></i></div>
+                        <h3>Inspection Logs &amp; Score (0&ndash;1000)</h3>
+                        <p>Export clean Excel duty logs for clinic/school compliance audits and track staff consistency transparently using TVA Reliability Score.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5-Min Blueprint -->
+        <section id="blueprint" class="ind-blueprint-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-stopwatch"></i> Ready in 5 Minutes</div>
+                    <h2 class="section-title">Setup Blueprint for <em class="serif-accent">Schools &amp; Clinics</em></h2>
+                    <p class="section-desc">Configure your departments and daily shifts cleanly on Web, Windows (.EXE), or Android (.APK).</p>
+                </div>
+
+                <div class="ind-blueprint-grid">
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 1 &middot; DEPARTMENTS</span>
+                        <h3>Clear Wing / Dept Folders</h3>
+                        <p>Keep teaching, medical, admin, and facility duties cleanly separated.</p>
+                        <ul class="ind-template-list">
+                            <li><span>OPD, Front Desk &amp; Admissions</span> <span class="mono-tag">Front Office</span></li>
+                            <li><span>Lab, Pharmacy &amp; Equipment</span> <span class="mono-tag">Clinical</span></li>
+                            <li><span>Academics, Timetable &amp; Exams</span> <span class="mono-tag">Faculty</span></li>
+                            <li><span>Housekeeping, Security &amp; Buses</span> <span class="mono-tag">Facility</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 2 &middot; SHIFT ROUTINES</span>
+                        <h3>Zero-Register Checklists</h3>
+                        <p>Daily staff tasks generate automatically on every shift morning.</p>
+                        <ul class="ind-template-list">
+                            <li><span>7:30 AM Campus / OPD Opening Check</span> <span class="mono-tag">Mon&ndash;Sat</span></li>
+                            <li><span>12:30 PM Fee / Billing Reconciliation</span> <span class="mono-tag">Daily</span></li>
+                            <li><span>3:00 PM Equipment &amp; Hygiene Audit</span> <span class="mono-tag">Daily</span></li>
+                            <li><span>Sat 4:00 PM Weekly Stock Count</span> <span class="mono-tag">Weekly</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 3 &middot; VERIFICATION</span>
+                        <h3>Digital Sign-Offs &amp; Logs</h3>
+                        <p>Full audit trail replacing loose paper registers forever.</p>
+                        <ul class="ind-template-list">
+                            <li><span>Voice Tasks in Hindi &amp; English</span> <span class="mono-tag">Whisper AI</span></li>
+                            <li><span>Handover Forward Across Shifts</span> <span class="mono-tag">Shift Notes</span></li>
+                            <li><span>Head Verification &amp; Approval</span> <span class="mono-tag">Verified</span></li>
+                            <li><span>Monthly Inspection Excel Log</span> <span class="mono-tag">.XLSX</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ind-role-grid">
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Admin Tier</div>
+                        <h4>Principal / Medical Director / Trustee</h4>
+                        <p>Bird&rsquo;s-eye dashboard of daily campus/clinic readiness, unresolved blockers, staff Reliability Scores (0&ndash;1000), and Excel inspection exports.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Manager Tier</div>
+                        <h4>Academic Coordinator / Head Nurse</h4>
+                        <p>Assign rosters &amp; duties, verify completed morning/evening checklists, handle forwarded tasks, and monitor department escalations.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Staff Tier</div>
+                        <h4>Teachers, Nurses, Reception &amp; Support</h4>
+                        <p>Simple mobile Android `.APK` &amp; Web list showing today&rsquo;s exact duties, Hindi/English Voice AI, 1-tap complete, and personal Reliability Score.</p>
+                    </div>
+                </div>
+
+                <div class="ind-pricing-banner">
+                    <div class="ind-pricing-copy">
+                        <h3>Flat &#8377; Pricing for Schools &amp; Clinics</h3>
+                        <p>Start Free Forever with up to 10 staff members. Scale to 25 staff at a flat &#8377;2,999/mo or unlock Enterprise multi-branch access with zero foreign currency fees.</p>
+                        <div class="ind-pricing-pills">
+                            <span><i class="fa-solid fa-check"></i> Free Forever (10 Users)</span>
+                            <span><i class="fa-solid fa-check"></i> Hindi &amp; English Voice Support</span>
+                            <span><i class="fa-solid fa-check"></i> Web + Windows .EXE + Android .APK</span>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Get Your Org Free</button>
+                        <a href="/#pricing" class="btn btn-secondary"><i class="fa-solid fa-tags"></i> See Full Plans</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-circle-question"></i> Schools &amp; Clinics FAQ</div>
+                    <h2 class="section-title">Questions Administrators <em class="serif-accent">Ask Us</em></h2>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">Can housekeeping, reception, and nursing staff use TVA in Hindi? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes! TVA&rsquo;s Whisper Voice AI understands Hindi, Hinglish, and English, and the mobile interface stays clean and distraction-free so any staff member can mark tasks done in seconds.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How long does it take to replace our daily paper duty registers? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Just 5 minutes. Create your organization, add your department folders, set your daily morning/evening routines once, and staff start receiving their daily checklists automatically.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can shift staff hand over incomplete duties to the next shift? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes &mdash; Smart Task Forwarding lets outgoing staff forward an open task with a clear handover note to the incoming coordinator or shift team.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can we run multiple branches (e.g., 2 clinics or 2 school wings) separately? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes! Create separate projects per branch or wing inside your organization, assign Managers per wing, and pull Excel reports filtered by wing anytime.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cross-Industry Switcher -->
+        <section class="ind-switcher-section">
+            <div class="container">
+                <div class="section-header" style="margin-bottom:0;">
+                    <div class="badge"><i class="fa-solid fa-compass"></i> Explore Other Fields</div>
+                    <h2 class="section-title" style="font-size:32px;">Built for Every Type of <em class="serif-accent">Indian Team</em></h2>
+                </div>
+                <div class="ind-switcher-grid">
+                    <a href="/agencies" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-bullhorn" style="color:#2563eb;"></i> Agencies</strong>
+                        <span>Client boards, QC handovers &amp; flat team pricing</span>
+                    </a>
+                    <a href="/ca-firms" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-file-invoice-dollar" style="color:#4f46e5;"></i> CA &amp; CS Firms</strong>
+                        <span>GST, ITR, TDS &amp; ROC templates + client tracking</span>
+                    </a>
+                    <a href="/construction" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-helmet-safety" style="color:#ea580c;"></i> Construction</strong>
+                        <span>Site checklists, photo proof &amp; supervisor logs</span>
+                    </a>
+                    <a href="/schools-clinics" class="ind-switcher-card active">
+                        <strong><i class="fa-solid fa-hospital-user" style="color:#059669;"></i> Schools &amp; Clinics</strong>
+                        <span>Daily staff duties in Hindi &amp; English without registers</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo" style="margin-bottom: 12px; display: inline-block;">
+                        <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                    </a>
+                    <p>Next-generation SaaS platform for project management, daily routine automation, and enterprise team orchestration.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="/#features">Features</a></li>
+                        <li><a href="/#downloads">Download .EXE</a></li>
+                        <li><a href="/#downloads">Download .APK</a></li>
+                        <li><a href="/#pricing">Pricing Plans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="/agencies">Agencies</a></li>
+                        <li><a href="/ca-firms">CA &amp; CS Firms</a></li>
+                        <li><a href="/construction">Construction</a></li>
+                        <li><a href="/schools-clinics">Schools &amp; Clinics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ &amp; Docs</a></li>
+                        <li><a href="https://app.tvatask.com" target="_blank"><i class="fa-solid fa-globe"></i> Live Web App</a></li>
+                        <li><a href="javascript:void(0)" onclick="showCustomAlert('Release Notes', 'TVA Version 2.4.0 Features:\n• Admin Multi-Filter Custom Excel Generator\n• Manager Project-Scoped Report Exporting\n• Multi-tenant Organization Architecture\n• AI Task Assistant with Voice (Groq Whisper)\n• Automated Daily Routine Schedules\n• Native Windows (.EXE) &amp; Android (.APK) Support', 'info')"><i class="fa-solid fa-code-branch"></i> Release Notes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="mailto:help@tvatask.com"><i class="fa-solid fa-envelope"></i> help@tvatask.com</a></li>
+                        <li><a href="tel:+917016054709"><i class="fa-solid fa-phone"></i> +91 70160 54709</a></li>
+                        <li><a href="javascript:void(0)" onclick="openPrivacyModal()"><i class="fa-solid fa-shield-halved"></i> Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" onclick="openTermsModal()"><i class="fa-solid fa-file-contract"></i> Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TVA SaaS Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Modals -->
+    <div class="modal-overlay" id="download-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div style="font-size: 40px; margin-bottom: 12px; color: #2563eb;"><i class="fa-solid fa-box-open"></i></div>
+            <h3 id="modal-platform-title" style="margin-bottom: 8px;">TVA Installer</h3>
+            <p id="modal-platform-desc" style="font-size: 14px; color: #64748b; margin-bottom: 24px;">Preparing package for download...</p>
+            <button id="confirm-download-btn" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-download"></i> Start Download</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="org-register-modal">
+        <div class="modal-content modal-lg">
+            <button class="modal-close" onclick="closeOrgRegisterModal()">&times;</button>
+            <div class="modal-header-badge"><i class="fa-solid fa-building-user"></i> Organization Onboarding</div>
+            <h3 style="margin-bottom: 6px; font-size: 22px;">Get Your Own Organization</h3>
+            <p style="font-size: 13.5px; color: #64748b; margin-bottom: 20px;">Complete 2 simple sections to set up your school, coaching centre, or clinic workspace.</p>
+
+            <div class="form-stepper">
+                <div class="step-item active" id="step-indicator-1"><div class="step-num">1</div><span>Personal Info</span></div>
+                <div class="step-line" id="step-line-1"></div>
+                <div class="step-item" id="step-indicator-2"><div class="step-num">2</div><span>Organization &amp; Admin</span></div>
+            </div>
+
+            <form id="org-register-form" onsubmit="handleOrgRegisterSubmit(event)">
+                <div class="form-section active" id="form-section-1">
+                    <div class="section-title-sm"><i class="fa-solid fa-user"></i> Section 1: Administrator Personal Info</div>
+                    <div class="form-row">
+                        <div class="form-group"><label>First Name <span class="required">*</span></label><input type="text" id="reg-fname" class="form-control" placeholder="e.g. Dr. Sneha" required></div>
+                        <div class="form-group"><label>Last Name <span class="required">*</span></label><input type="text" id="reg-lname" class="form-control" placeholder="e.g. Desai" required></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Work Email Address <span class="required">*</span></label><input type="email" id="reg-email" class="form-control" placeholder="admin@careclinic.in" required></div>
+                        <div class="form-group"><label>Mobile / Phone Number <span class="required">*</span></label><input type="tel" id="reg-phone" class="form-control" placeholder="+91 9876543210" required></div>
+                    </div>
+                    <div class="form-group"><label>Designation / Role in Institution <span class="required">*</span></label><input type="text" id="reg-designation" class="form-control" placeholder="e.g. Principal / Medical Director" required></div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="closeOrgRegisterModal()">Cancel</button>
+                        <button type="button" class="btn btn-primary" onclick="goToStep(2)">Next: Institution Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="form-section" id="form-section-2">
+                    <div class="section-title-sm"><i class="fa-solid fa-building"></i> Section 2: Institution &amp; Admin Credentials</div>
+                    <div class="form-group"><label>School / Clinic Name <span class="required">*</span></label><input type="text" id="reg-orgname" class="form-control" placeholder="e.g. Sunrise Public School" oninput="updateAdminSuggestion()" required></div>
+                    <div class="form-group">
+                        <label>Organization Admin ID (Email/Username) <span class="required">*</span></label>
+                        <input type="text" id="reg-adminid" class="form-control" placeholder="e.g. admin@sunriseschool" required>
+                        <div class="suggestion-hint" id="adminid-suggestion"><i class="fa-solid fa-lightbulb" style="color:#f59e0b;"></i> Suggestion: Add <strong>@institutionname</strong> (e.g., <span id="suggested-format">admin@company</span>)</div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Admin Account Password <span class="required">*</span></label><input type="password" id="reg-password" class="form-control" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Confirm Password <span class="required">*</span></label><input type="password" id="reg-cpassword" class="form-control" placeholder="••••••••" required></div>
+                    </div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="goToStep(1)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                        <button type="submit" id="btn-submit-org" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Register &amp; Create Org</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="custom-alert-modal" style="z-index: 2000;">
+        <div class="modal-content modal-sm" style="text-align: center;">
+            <div id="alert-icon" style="font-size: 48px; margin-bottom: 12px; color: #ef4444;"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <h3 id="alert-title" style="margin-bottom: 8px; font-size: 20px;">Notice</h3>
+            <p id="alert-message" style="font-size: 14px; color: #475569; margin-bottom: 24px; line-height: 1.6;">Something went wrong.</p>
+            <button class="btn btn-primary" onclick="closeCustomAlert()" style="width: 100%;"><i class="fa-solid fa-check"></i> Understood</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="org-success-modal" style="z-index: 1900;">
+        <div class="modal-content modal-md" style="text-align: center;">
+            <div style="font-size: 56px; margin-bottom: 12px; color: #10b981;"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 style="margin-bottom: 6px; font-size: 24px; color: #0f172a;">Organization Provisioned!</h3>
+            <p style="font-size: 14px; color: #64748b; margin-bottom: 20px;">Your dedicated organization tenant and admin account are ready.</p>
+            <div class="success-details-card">
+                <div class="succ-row"><span>Organization Name:</span> <strong id="succ-org-name">My Company</strong></div>
+                <div class="succ-row"><span>Admin ID:</span> <strong id="succ-admin-id">admin@mycompany</strong></div>
+                <div class="succ-row"><span>Status:</span> <span class="succ-badge"><i class="fa-solid fa-circle"></i> Active &amp; Ready</span></div>
+            </div>
+            <div class="success-actions-grid">
+                <a href="https://app.tvatask.com" target="_blank" class="btn btn-primary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-solid fa-globe"></i> Launch Web Platform</a>
+                <button onclick="triggerDownloadModal('exe')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-brands fa-windows"></i> Windows (.EXE)</button>
+                <button onclick="triggerDownloadModal('apk')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-brands fa-android"></i> Android (.APK)</button>
+            </div>
+            <button onclick="closeOrgSuccessModal()" class="btn-text-close">Close Window</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="privacy-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closePrivacyModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div><h3>Privacy Policy</h3><p class="legal-badge"><i class="fa-solid fa-shield-halved"></i> TVA SaaS Platform</p></div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section"><h4>1. Information We Collect</h4><p>We collect account details, task &amp; project data, routine logs, and security audit logs strictly to deliver platform services.</p></section>
+                <section class="legal-section"><h4>2. Multi-Tenant Isolation &amp; Security</h4><p>Each organization runs with isolated tenant scoping, Bcrypt password hashing, and Role-Based Access Control (Admin, Manager, Employee).</p></section>
+                <section class="legal-section"><h4>3. Contact Us</h4><div class="legal-contact-card"><div><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:help@tvatask.com">help@tvatask.com</a></div><div><i class="fa-solid fa-phone"></i> Phone: +91 70160 54709</div></div></section>
+            </div>
+            <div class="legal-modal-footer"><button class="btn btn-primary" onclick="closePrivacyModal()"><i class="fa-solid fa-check"></i> I Understand &amp; Agree</button></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="terms-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closeTermsModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon" style="background: rgba(99, 102, 241, 0.1); color: #6366f1;"><i class="fa-solid fa-file-contract"></i></div>
+                <div><h3>Terms of Service</h3><p class="legal-badge"><i class="fa-solid fa-file-contract"></i> TVA Platform Agreement</p></div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section"><h4>1. Acceptance &amp; Subscription</h4><p>By accessing TVA via Web, Windows (.EXE), or Android (.APK), you agree to these Terms of Service governed by the laws of India.</p></section>
+            </div>
+            <div class="legal-modal-footer"><button class="btn btn-primary" onclick="closeTermsModal()"><i class="fa-solid fa-check"></i> Accept Terms</button></div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

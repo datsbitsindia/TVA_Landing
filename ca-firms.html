@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVA for CA &amp; CS Firms - GST, ITR, TDS &amp; ROC Compliance Task Tracking</title>
+    <meta name="description" content="Never miss a GST or ITR deadline again. Ready-made compliance templates, client-wise tracking and automatic reminders for your CA or CS firm staff.">
+
+    <!-- Google Fonts (Geist, Geist Mono, Instrument Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- Favicon & CSS -->
+    <link rel="icon" type="image/png" href="/tva-logo.png">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="/" class="logo">
+                <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                <span class="logo-tag">SaaS v2.4</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li class="nav-dropdown">
+                    <button type="button" class="nav-dropdown-trigger"><i class="fa-solid fa-layer-group" style="color:#2563eb;"></i> Industries <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="nav-dropdown-menu">
+                        <a href="/agencies" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#eff6ff;color:#2563eb;"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Agencies</strong>
+                                <span>Creative, digital, web &amp; client retainer teams</span>
+                            </div>
+                        </a>
+                        <a href="/ca-firms" class="nav-dropdown-item active">
+                            <div class="nav-dropdown-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>CA &amp; CS Firms</strong>
+                                <span>GST, ITR, TDS, ROC/MCA filings &amp; audits</span>
+                            </div>
+                        </a>
+                        <a href="/construction" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-helmet-safety"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Construction &amp; Sites</strong>
+                                <span>Site checklists, photo logs &amp; field supervision</span>
+                            </div>
+                        </a>
+                        <a href="/schools-clinics" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-hospital-user"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Schools &amp; Clinics</strong>
+                                <span>Daily staff duties, OPD/lab &amp; campus routines</span>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li><a href="#workflows">CA &amp; CS Workflows</a></li>
+                <li><a href="#blueprint">Compliance Templates</a></li>
+                <li><a href="/#pricing">Pricing (&#8377;)</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button onclick="openOrgRegisterModal()" class="btn btn-primary" style="padding:9px 16px;font-size:13px;white-space:nowrap;"><i class="fa-solid fa-building-user"></i> Start Free Org</button>
+                <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Industry Hero -->
+        <section class="ind-hero">
+            <div class="container ind-hero-grid">
+                <div class="ind-hero-copy">
+                    <div class="badge"><i class="fa-solid fa-file-invoice-dollar"></i> TVA FOR CHARTERED ACCOUNTANTS (CA) &amp; COMPANY SECRETARIES (CS)</div>
+                    <h1 class="ind-hero-title">Never miss a <em class="serif-accent">GST or ITR deadline</em> again.</h1>
+                    <p class="ind-hero-subtitle">Ready-made compliance templates, client-wise tracking and automatic reminders for your staff.</p>
+
+                    <div class="ind-hero-bullets">
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-calendar-check"></i> GST, ITR, TDS &amp; ROC/MCA</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-folder-tree"></i> Client-Wise Tracking</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-user-check"></i> Article &rarr; Partner Sign-Off</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-file-excel"></i> 1-Click Compliance Excel</span>
+                    </div>
+
+                    <div class="ind-hero-actions">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-building-user"></i> Set Up Your Firm Free</button>
+                        <button onclick="window.open('https://app.tvatask.com', '_blank')" class="btn btn-secondary"><i class="fa-solid fa-globe"></i> Live Web App</button>
+                        <button onclick="triggerDownloadModal('exe')" class="btn btn-secondary"><i class="fa-brands fa-windows"></i> Windows .EXE</button>
+                    </div>
+                    <p class="ind-hero-note"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Free forever up to 10 staff/articles &middot; Flat &#8377; team pricing &middot; Set up in 5 minutes</p>
+                </div>
+
+                <!-- Live CA & CS Practice Mockup -->
+                <div class="ind-mockup">
+                    <div class="ind-mockup-bar">
+                        <div class="ind-mockup-dots">
+                            <span style="background:#ef4444;"></span>
+                            <span style="background:#f59e0b;"></span>
+                            <span style="background:#10b981;"></span>
+                        </div>
+                        <span>app.tvatask.com &middot; CA / CS Practice Desk</span>
+                    </div>
+                    <div class="ind-mockup-body">
+                        <div class="ind-mockup-kpis">
+                            <div class="ind-mockup-kpi">
+                                <span>Monthly Filings</span>
+                                <strong>68 Active</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Partner Verified</span>
+                                <strong style="color:#059669;">54 Filed</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Client Docs Wait</span>
+                                <strong style="color:#d97706;">4 Blocked</strong>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-list">
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>GSTR-3B Return &mdash; Sharma Textiles Pvt Ltd</strong>
+                                    <small>Article: Rohan &rarr; Forwarded to Partner Verify &middot; Challan Paid</small>
+                                </div>
+                                <span class="ind-task-pill pill-green">Verified</span>
+                            </div>
+
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>ROC AOC-4 &amp; MGT-7 Filing &mdash; Apex Infra LLP</strong>
+                                    <small>CS Compliance Desk &middot; Board Resolution PDF Attached</small>
+                                </div>
+                                <span class="ind-task-pill pill-blue">Partner Review</span>
+                            </div>
+
+                            <div class="ind-task-row is-blocked">
+                                <div class="ind-task-main">
+                                    <strong>ITR-6 &amp; Tax Audit &mdash; Metro Trading Co.</strong>
+                                    <small><i class="fa-solid fa-triangle-exclamation" style="color:#ea580c;"></i> Blocked Flag: Waiting for client OTP &amp; Q4 Bank Statement</small>
+                                </div>
+                                <span class="ind-task-pill pill-amber">Waiting Client</span>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-foot">
+                            <span><i class="fa-solid fa-bell" style="color:#2563eb;"></i> Auto &lt;24h &amp; &lt;4h Deadline Escalations On</span>
+                            <strong>Multi-Tenant Isolated</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Strip -->
+        <section class="ind-trust-bar">
+            <div class="container ind-trust-grid">
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-arrows-spin"></i>
+                    <div>
+                        <strong>Recurring Compliance Routines</strong>
+                        <span>GST, TDS, ITR &amp; ROC on autopilot</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <div>
+                        <strong>Partner Verification Gate</strong>
+                        <span>Verify or return to article with notes</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-lock"></i>
+                    <div>
+                        <strong>Isolated Firm Workspace</strong>
+                        <span>Strict Role-Based Access Control</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-file-excel"></i>
+                    <div>
+                        <strong>5-Way Excel Audit Reports</strong>
+                        <span>By Client, Staff, Date, Status, Priority</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pain vs TVA -->
+        <section class="ind-pain-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-arrows-left-right"></i> Designed for CA &amp; CS Practices</div>
+                    <h2 class="section-title">End Last-Minute Filing Panic Across <em class="serif-accent">Every Client</em></h2>
+                    <p class="section-desc">Whether you manage monthly GST/TDS returns, Tax Audits, or ROC/MCA secretarial compliance, partners always see exactly what is filed, under review, or stuck on a client.</p>
+                </div>
+
+                <div class="ind-pain-grid">
+                    <div class="ind-compare-card">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-xmark" style="color:#ef4444;"></i> Excel Compliance Trackers &amp; Verbal Follow-ups</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Static spreadsheets break when 10+ articles update GST, TDS, and ROC status simultaneously.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Partners discover on the 19th night that a client never shared the purchase register or DSC/OTP.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Working papers, challans, and revision notes sit in disconnected personal folders and emails.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Zero clear audit trail of which article prepared the computation and which senior verified it.</li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-compare-card is-tva">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Compliance Control Inside TVA</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Live client-wise project boards plus recurring monthly/quarterly compliance routines with automatic reminders.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Articles tap &ldquo;I am Blocked&rdquo; as soon as client documents or OTPs stall &mdash; alerting partners days before the due date.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Attach working papers, ROC drafts, and computation PDFs directly inside each filing task&rsquo;s discussion thread.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Full handover log from Article &rarr; Senior Lead &rarr; Partner Verify/Unverify, plus 1-click Excel filing summaries.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6 CA & CS Workflows -->
+        <section id="workflows" class="ind-workflows-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-gears"></i> Built-In Practice Workflows</div>
+                    <h2 class="section-title">Built for Both <em class="serif-accent">CA Firms &amp; CS Practices</em></h2>
+                    <p class="section-desc">Run tax, audit, GST, and MCA secretarial deadlines from one unified portal on Web, Windows Desktop (.EXE), and Android (.APK).</p>
+                </div>
+
+                <div class="ind-workflows-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-folder-tree"></i></div>
+                        <h3>Client-Wise &amp; Service-Wise Folders</h3>
+                        <p>Organize tasks by Client Entity (Pvt Ltd, LLP, Trust, Individual) or by Compliance Desk (GST, ITR, TDS, ROC/MCA) &mdash; view pending filings per client in seconds.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                        <h3>Recurring Statutory Routines</h3>
+                        <p>Set up automated recurring templates for monthly GSTR-1/3B prep, TDS challan payments, quarterly board meetings, DIR-3 KYC, and advance tax reminders.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-file-signature"></i></div>
+                        <h3>Article &rarr; Senior &rarr; Partner Review</h3>
+                        <p>Paid staff and articles forward prepared returns to Seniors/Partners for Testing &amp; Review. Partners Verify finalized filings or Unverify with exact correction comments.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3>&ldquo;Waiting on Client&rdquo; Blocker Radar</h3>
+                        <p>Separate internal delays from client bottlenecks. When a client delays bank statements, Form 16, or DSC, staff flag &ldquo;I am Blocked&rdquo; so partners see why immediately.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-file-excel"></i></div>
+                        <h3>Multi-Filter Filing Excel Reports</h3>
+                        <p>Export clean `.xlsx` compliance trackers filtered by Client Project, Article/Staff, Filing Period, Priority, or Completion Status for weekly partner review meetings.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3>Staff Reliability Score (0&ndash;1000)</h3>
+                        <p>Measure article &amp; associate consistency objectively based on on-time filing preparation, verified work quality, and zero missed reminders across the financial year.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compliance Blueprint -->
+        <section id="blueprint" class="ind-blueprint-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-stopwatch"></i> Ready Templates</div>
+                    <h2 class="section-title">5-Minute Setup Blueprint for <em class="serif-accent">CA &amp; CS Firms</em></h2>
+                    <p class="section-desc">Use this proven project &amp; routine layout when onboarding your firm on TVA.</p>
+                </div>
+
+                <div class="ind-blueprint-grid">
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 1 &middot; PRACTICE FOLDERS</span>
+                        <h3>Client &amp; Desk Structure</h3>
+                        <p>Group work by compliance stream and key retainer clients.</p>
+                        <ul class="ind-template-list">
+                            <li><span>GST Desk (GSTR-1, 3B, 9)</span> <span class="mono-tag">Monthly</span></li>
+                            <li><span>ROC / MCA &amp; Secretarial (CS)</span> <span class="mono-tag">MCA Filings</span></li>
+                            <li><span>ITR, TDS &amp; Tax Audit Desk</span> <span class="mono-tag">Direct Tax</span></li>
+                            <li><span>Key Client Folders (LLP / Pvt Ltd)</span> <span class="mono-tag">Retainers</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 2 &middot; AUTO ROUTINES</span>
+                        <h3>Compliance Schedule Cadence</h3>
+                        <p>Receive automatic `&lt;24h` and `&lt;4h` nudges before statutory due dates.</p>
+                        <ul class="ind-template-list">
+                            <li><span>Client Data Collection Follow-up</span> <span class="mono-tag">5th Monthly</span></li>
+                            <li><span>TDS Challan Working &amp; Payment</span> <span class="mono-tag">7th Monthly</span></li>
+                            <li><span>GSTR-1 &amp; 2B Reconciliation</span> <span class="mono-tag">11th Monthly</span></li>
+                            <li><span>GSTR-3B Verification &amp; Filing</span> <span class="mono-tag">20th Monthly</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 3 &middot; REVIEW TRAIL</span>
+                        <h3>Proof &amp; Working Papers</h3>
+                        <p>Every return stays linked to its computation, challan, and handover history.</p>
+                        <ul class="ind-template-list">
+                            <li><span>Attach Tally / Working Excel PDFs</span> <span class="mono-tag">Attachments</span></li>
+                            <li><span>Log OTP / Client Doc Delays</span> <span class="mono-tag">Blocker Flag</span></li>
+                            <li><span>Senior / Partner Verification Gate</span> <span class="mono-tag">Verify Lock</span></li>
+                            <li><span>1-Click Monthly Partner Summary</span> <span class="mono-tag">.XLSX</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ind-role-grid">
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Admin Tier</div>
+                        <h4>Managing Partners / Senior CS</h4>
+                        <p>Full firm-wide visibility across GST, Income Tax, Audit &amp; ROC projects, staff Reliability Scores (0&ndash;1000), and org-wide Excel reporting.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Manager Tier</div>
+                        <h4>Audit Leads / Qualified CAs &amp; CS</h4>
+                        <p>Assign client returns to articles/trainees, monitor `&lt;4h` escalation risks, review attachments, and Verify or Unverify returns prior to portal upload.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Staff Tier</div>
+                        <h4>Articles, CS Trainees &amp; Paid Staff</h4>
+                        <p>Clear daily checklist of assigned client filings, automatic deadline alerts, 1-tap &ldquo;I am Blocked&rdquo; escalation for client delays, and personal Reliability Score.</p>
+                    </div>
+                </div>
+
+                <div class="ind-pricing-banner">
+                    <div class="ind-pricing-copy">
+                        <h3>Flat &#8377; Pricing for Your Entire CA / CS Practice</h3>
+                        <p>Start Free Forever with up to 10 articles &amp; partners. Upgrade to Pro (25 users at &#8377;2,999/mo) or Enterprise as your practice grows &mdash; no complicated per-client fees.</p>
+                        <div class="ind-pricing-pills">
+                            <span><i class="fa-solid fa-check"></i> Free Forever (10 Users)</span>
+                            <span><i class="fa-solid fa-check"></i> Isolated Tenant Database</span>
+                            <span><i class="fa-solid fa-check"></i> Windows Desktop .EXE + Web + Android</span>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Get Your Org Free</button>
+                        <a href="/#pricing" class="btn btn-secondary"><i class="fa-solid fa-tags"></i> See Full Plans</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-circle-question"></i> CA &amp; CS Practice FAQ</div>
+                    <h2 class="section-title">Questions Firm Partners <em class="serif-accent">Ask Us</em></h2>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">Does TVA work for CS (Company Secretary) firms as well as CA firms? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes! Both CA and CS practices use the exact same client-wise folders, recurring compliance routines, Partner Verify sign-offs, and Excel exports for MCA/ROC filings, board resolutions, DIR-3 KYC, AOC-4, MGT-7, GST, ITR, and Tax Audits.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How do Partners review returns before filing on the portal? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Articles attach computations and forward the task into review. Partners inspect comments and files, then click Verify to lock it &mdash; or Unverify with notes if revisions are required.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can articles install TVA on office PCs and phones? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes. TVA runs natively on Windows desktops (.EXE), Android phones (.APK), and any browser at app.tvatask.com with real-time sync.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Is our firm&rsquo;s client task data kept private and isolated? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">100%. Every registered organization receives strict multi-tenant data isolation with Role-Based Access Control (Admin, Manager, Staff) and encrypted password storage.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cross-Industry Switcher -->
+        <section class="ind-switcher-section">
+            <div class="container">
+                <div class="section-header" style="margin-bottom:0;">
+                    <div class="badge"><i class="fa-solid fa-compass"></i> Explore Other Fields</div>
+                    <h2 class="section-title" style="font-size:32px;">Built for Every Type of <em class="serif-accent">Indian Team</em></h2>
+                </div>
+                <div class="ind-switcher-grid">
+                    <a href="/agencies" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-bullhorn" style="color:#2563eb;"></i> Agencies</strong>
+                        <span>Client boards, QC handovers &amp; flat team pricing</span>
+                    </a>
+                    <a href="/ca-firms" class="ind-switcher-card active">
+                        <strong><i class="fa-solid fa-file-invoice-dollar" style="color:#4f46e5;"></i> CA &amp; CS Firms</strong>
+                        <span>GST, ITR, TDS &amp; ROC templates + client tracking</span>
+                    </a>
+                    <a href="/construction" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-helmet-safety" style="color:#ea580c;"></i> Construction</strong>
+                        <span>Site checklists, photo proof &amp; supervisor logs</span>
+                    </a>
+                    <a href="/schools-clinics" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-hospital-user" style="color:#059669;"></i> Schools &amp; Clinics</strong>
+                        <span>Daily staff duties in Hindi &amp; English without registers</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo" style="margin-bottom: 12px; display: inline-block;">
+                        <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                    </a>
+                    <p>Next-generation SaaS platform for project management, daily routine automation, and enterprise team orchestration.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="/#features">Features</a></li>
+                        <li><a href="/#downloads">Download .EXE</a></li>
+                        <li><a href="/#downloads">Download .APK</a></li>
+                        <li><a href="/#pricing">Pricing Plans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="/agencies">Agencies</a></li>
+                        <li><a href="/ca-firms">CA &amp; CS Firms</a></li>
+                        <li><a href="/construction">Construction</a></li>
+                        <li><a href="/schools-clinics">Schools &amp; Clinics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ &amp; Docs</a></li>
+                        <li><a href="https://app.tvatask.com" target="_blank"><i class="fa-solid fa-globe"></i> Live Web App</a></li>
+                        <li><a href="javascript:void(0)" onclick="showCustomAlert('Release Notes', 'TVA Version 2.4.0 Features:\n• Admin Multi-Filter Custom Excel Generator\n• Manager Project-Scoped Report Exporting\n• Multi-tenant Organization Architecture\n• AI Task Assistant with Voice (Groq Whisper)\n• Automated Daily Routine Schedules\n• Native Windows (.EXE) &amp; Android (.APK) Support', 'info')"><i class="fa-solid fa-code-branch"></i> Release Notes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="mailto:help@tvatask.com"><i class="fa-solid fa-envelope"></i> help@tvatask.com</a></li>
+                        <li><a href="tel:+917016054709"><i class="fa-solid fa-phone"></i> +91 70160 54709</a></li>
+                        <li><a href="javascript:void(0)" onclick="openPrivacyModal()"><i class="fa-solid fa-shield-halved"></i> Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" onclick="openTermsModal()"><i class="fa-solid fa-file-contract"></i> Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TVA SaaS Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Modals -->
+    <div class="modal-overlay" id="download-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div style="font-size: 40px; margin-bottom: 12px; color: #2563eb;"><i class="fa-solid fa-box-open"></i></div>
+            <h3 id="modal-platform-title" style="margin-bottom: 8px;">TVA Installer</h3>
+            <p id="modal-platform-desc" style="font-size: 14px; color: #64748b; margin-bottom: 24px;">Preparing package for download...</p>
+            <button id="confirm-download-btn" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-download"></i> Start Download</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="org-register-modal">
+        <div class="modal-content modal-lg">
+            <button class="modal-close" onclick="closeOrgRegisterModal()">&times;</button>
+            <div class="modal-header-badge"><i class="fa-solid fa-building-user"></i> Organization Onboarding</div>
+            <h3 style="margin-bottom: 6px; font-size: 22px;">Get Your Own Organization</h3>
+            <p style="font-size: 13.5px; color: #64748b; margin-bottom: 20px;">Complete 2 simple sections to automatically provision your firm &amp; partner admin account.</p>
+
+            <div class="form-stepper">
+                <div class="step-item active" id="step-indicator-1"><div class="step-num">1</div><span>Personal Info</span></div>
+                <div class="step-line" id="step-line-1"></div>
+                <div class="step-item" id="step-indicator-2"><div class="step-num">2</div><span>Organization &amp; Admin</span></div>
+            </div>
+
+            <form id="org-register-form" onsubmit="handleOrgRegisterSubmit(event)">
+                <div class="form-section active" id="form-section-1">
+                    <div class="section-title-sm"><i class="fa-solid fa-user"></i> Section 1: Partner / Administrator Information</div>
+                    <div class="form-row">
+                        <div class="form-group"><label>First Name <span class="required">*</span></label><input type="text" id="reg-fname" class="form-control" placeholder="e.g. Amit" required></div>
+                        <div class="form-group"><label>Last Name <span class="required">*</span></label><input type="text" id="reg-lname" class="form-control" placeholder="e.g. Mehta" required></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Work Email Address <span class="required">*</span></label><input type="email" id="reg-email" class="form-control" placeholder="amit@mehtaca.in" required></div>
+                        <div class="form-group"><label>Mobile / Phone Number <span class="required">*</span></label><input type="tel" id="reg-phone" class="form-control" placeholder="+91 9876543210" required></div>
+                    </div>
+                    <div class="form-group"><label>Designation / Role in Firm <span class="required">*</span></label><input type="text" id="reg-designation" class="form-control" placeholder="e.g. Managing Partner (CA / CS)" required></div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="closeOrgRegisterModal()">Cancel</button>
+                        <button type="button" class="btn btn-primary" onclick="goToStep(2)">Next: Organization Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="form-section" id="form-section-2">
+                    <div class="section-title-sm"><i class="fa-solid fa-building"></i> Section 2: Firm &amp; Admin Credentials</div>
+                    <div class="form-group"><label>Firm Name <span class="required">*</span></label><input type="text" id="reg-orgname" class="form-control" placeholder="e.g. Mehta &amp; Associates" oninput="updateAdminSuggestion()" required></div>
+                    <div class="form-group">
+                        <label>Organization Admin ID (Email/Username) <span class="required">*</span></label>
+                        <input type="text" id="reg-adminid" class="form-control" placeholder="e.g. admin@mehtaassociates" required>
+                        <div class="suggestion-hint" id="adminid-suggestion"><i class="fa-solid fa-lightbulb" style="color:#f59e0b;"></i> Suggestion: Add <strong>@firmname</strong> (e.g., <span id="suggested-format">admin@company</span>)</div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Admin Account Password <span class="required">*</span></label><input type="password" id="reg-password" class="form-control" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Confirm Password <span class="required">*</span></label><input type="password" id="reg-cpassword" class="form-control" placeholder="••••••••" required></div>
+                    </div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="goToStep(1)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                        <button type="submit" id="btn-submit-org" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Register &amp; Create Firm</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="custom-alert-modal" style="z-index: 2000;">
+        <div class="modal-content modal-sm" style="text-align: center;">
+            <div id="alert-icon" style="font-size: 48px; margin-bottom: 12px; color: #ef4444;"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <h3 id="alert-title" style="margin-bottom: 8px; font-size: 20px;">Notice</h3>
+            <p id="alert-message" style="font-size: 14px; color: #475569; margin-bottom: 24px; line-height: 1.6;">Something went wrong.</p>
+            <button class="btn btn-primary" onclick="closeCustomAlert()" style="width: 100%;"><i class="fa-solid fa-check"></i> Understood</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="org-success-modal" style="z-index: 1900;">
+        <div class="modal-content modal-md" style="text-align: center;">
+            <div style="font-size: 56px; margin-bottom: 12px; color: #10b981;"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 style="margin-bottom: 6px; font-size: 24px; color: #0f172a;">Organization Provisioned!</h3>
+            <p style="font-size: 14px; color: #64748b; margin-bottom: 20px;">Your dedicated organization tenant and admin account are ready.</p>
+            <div class="success-details-card">
+                <div class="succ-row"><span>Organization Name:</span> <strong id="succ-org-name">My Company</strong></div>
+                <div class="succ-row"><span>Admin ID:</span> <strong id="succ-admin-id">admin@mycompany</strong></div>
+                <div class="succ-row"><span>Status:</span> <span class="succ-badge"><i class="fa-solid fa-circle"></i> Active &amp; Ready</span></div>
+            </div>
+            <div class="success-actions-grid">
+                <a href="https://app.tvatask.com" target="_blank" class="btn btn-primary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-solid fa-globe"></i> Launch Web Platform</a>
+                <button onclick="triggerDownloadModal('exe')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-brands fa-windows"></i> Windows (.EXE)</button>
+                <button onclick="triggerDownloadModal('apk')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-brands fa-android"></i> Android (.APK)</button>
+            </div>
+            <button onclick="closeOrgSuccessModal()" class="btn-text-close">Close Window</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="privacy-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closePrivacyModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div><h3>Privacy Policy</h3><p class="legal-badge"><i class="fa-solid fa-shield-halved"></i> TVA SaaS Platform</p></div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section"><h4>1. Information We Collect</h4><p>We collect account details, task &amp; project data, routine logs, and security audit logs strictly to deliver platform services.</p></section>
+                <section class="legal-section"><h4>2. Multi-Tenant Isolation &amp; Security</h4><p>Each organization runs with isolated tenant scoping, Bcrypt password hashing, and Role-Based Access Control (Admin, Manager, Employee).</p></section>
+                <section class="legal-section"><h4>3. Contact Us</h4><div class="legal-contact-card"><div><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:help@tvatask.com">help@tvatask.com</a></div><div><i class="fa-solid fa-phone"></i> Phone: +91 70160 54709</div></div></section>
+            </div>
+            <div class="legal-modal-footer"><button class="btn btn-primary" onclick="closePrivacyModal()"><i class="fa-solid fa-check"></i> I Understand &amp; Agree</button></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="terms-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closeTermsModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon" style="background: rgba(99, 102, 241, 0.1); color: #6366f1;"><i class="fa-solid fa-file-contract"></i></div>
+                <div><h3>Terms of Service</h3><p class="legal-badge"><i class="fa-solid fa-file-contract"></i> TVA Platform Agreement</p></div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section"><h4>1. Acceptance &amp; Subscription</h4><p>By accessing TVA via Web, Windows (.EXE), or Android (.APK), you agree to these Terms of Service governed by the laws of India.</p></section>
+            </div>
+            <div class="legal-modal-footer"><button class="btn btn-primary" onclick="closeTermsModal()"><i class="fa-solid fa-check"></i> Accept Terms</button></div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
