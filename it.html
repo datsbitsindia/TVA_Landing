@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVA for IT &amp; Software Teams - Sprint Tasks, QA Handovers &amp; Release Control</title>
+    <meta name="description" content="Every sprint task, bug and release on one clear board. Track dev deliverables, QA verification, blockers and daily ops routines without complex setup.">
+
+    <!-- Google Fonts (Geist, Geist Mono, Instrument Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- Favicon & CSS -->
+    <link rel="icon" type="image/png" href="/tva-logo.png">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="/" class="logo">
+                <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                <span class="logo-tag">SaaS v2.4</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li class="nav-dropdown">
+                    <button type="button" class="nav-dropdown-trigger"><i class="fa-solid fa-layer-group" style="color:#2563eb;"></i> Industries <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="nav-dropdown-menu">
+                        <a href="/agencies" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#eff6ff;color:#2563eb;"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Agencies</strong>
+                                <span>Creative, digital, web &amp; client retainer teams</span>
+                            </div>
+                        </a>
+                        <a href="/ca-firms" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>CA &amp; CS Firms</strong>
+                                <span>GST, ITR, TDS, ROC/MCA filings &amp; audits</span>
+                            </div>
+                        </a>
+                        <a href="/construction" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-helmet-safety"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Construction &amp; Sites</strong>
+                                <span>Site checklists, photo logs &amp; field supervision</span>
+                            </div>
+                        </a>
+                        <a href="/schools-clinics" class="nav-dropdown-item">
+                            <div class="nav-dropdown-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-hospital-user"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>Schools &amp; Clinics</strong>
+                                <span>Daily staff duties, OPD/lab &amp; campus routines</span>
+                            </div>
+                        </a>
+                        <a href="/it" class="nav-dropdown-item active">
+                            <div class="nav-dropdown-icon" style="background:#f0f9ff;color:#0284c7;"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div class="nav-dropdown-text">
+                                <strong>IT &amp; Software Teams</strong>
+                                <span>Sprint tasks, Dev &rarr; QA handovers &amp; releases</span>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+                <li><a href="#workflows">IT Workflows</a></li>
+                <li><a href="#blueprint">5-Min Sprint Setup</a></li>
+                <li><a href="/#pricing">Pricing (&#8377;)</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button onclick="openOrgRegisterModal()" class="btn btn-primary" style="padding:9px 16px;font-size:13px;white-space:nowrap;"><i class="fa-solid fa-building-user"></i> Start Free Org</button>
+                <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Industry Hero -->
+        <section class="ind-hero">
+            <div class="container ind-hero-grid">
+                <div class="ind-hero-copy">
+                    <div class="badge"><i class="fa-solid fa-laptop-code"></i> TVA FOR IT COMPANIES, SAAS &amp; SOFTWARE TEAMS</div>
+                    <h1 class="ind-hero-title">Every sprint task, bug and release on <em class="serif-accent">one clear board.</em></h1>
+                    <p class="ind-hero-subtitle">Track developer tasks, Dev &rarr; QA handovers, daily server routines and production blockers in one fast workspace &mdash; at a flat &#8377; price without heavy US tool bloat.</p>
+
+                    <div class="ind-hero-bullets">
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-code-branch"></i> Dev &rarr; QA Verification Gate</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-users"></i> Frontend + Backend + QA Sync</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-stopwatch"></i> Built-In Task Timer</span>
+                        <span class="ind-hero-bullet"><i class="fa-solid fa-award"></i> Reliability Score 0&ndash;1000</span>
+                    </div>
+
+                    <div class="ind-hero-actions">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-building-user"></i> Create Free IT Org</button>
+                        <button onclick="window.open('https://app.tvatask.com', '_blank')" class="btn btn-secondary"><i class="fa-solid fa-globe"></i> Live Web App</button>
+                        <button onclick="triggerDownloadModal('exe')" class="btn btn-secondary"><i class="fa-brands fa-windows"></i> Windows .EXE</button>
+                    </div>
+                    <p class="ind-hero-note"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Free forever up to 10 developers &middot; Multi-tenant org isolation &middot; Web, Windows (.EXE) &amp; Android (.APK)</p>
+                </div>
+
+                <!-- Live Engineering Desk Mockup -->
+                <div class="ind-mockup">
+                    <div class="ind-mockup-bar">
+                        <div class="ind-mockup-dots">
+                            <span style="background:#ef4444;"></span>
+                            <span style="background:#f59e0b;"></span>
+                            <span style="background:#10b981;"></span>
+                        </div>
+                        <span>app.tvatask.com &middot; Engineering &amp; QA Desk</span>
+                    </div>
+                    <div class="ind-mockup-body">
+                        <div class="ind-mockup-kpis">
+                            <div class="ind-mockup-kpi">
+                                <span>Active Modules</span>
+                                <strong>8 Projects</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Team Reliability</span>
+                                <strong style="color:#059669;">892 / 1000</strong>
+                            </div>
+                            <div class="ind-mockup-kpi">
+                                <span>Release Blockers</span>
+                                <strong style="color:#d97706;">1 Flagged</strong>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-list">
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>Payment Webhook Retry &amp; Timeout Fix</strong>
+                                    <small>Assignees: Ankit (API) + Priya (QA) &middot; Verified by Tech Lead</small>
+                                </div>
+                                <span class="ind-task-pill pill-green">Verified</span>
+                            </div>
+
+                            <div class="ind-task-row">
+                                <div class="ind-task-main">
+                                    <strong>Multi-Tenant Auth Session Refresh Patch</strong>
+                                    <small>Forwarded: Backend &rarr; QA Testing Queue &middot; 2.5h Logged</small>
+                                </div>
+                                <span class="ind-task-pill pill-blue">In QA</span>
+                            </div>
+
+                            <div class="ind-task-row is-blocked">
+                                <div class="ind-task-main">
+                                    <strong>Client Staging SSL &amp; DNS Cutover</strong>
+                                    <small><i class="fa-solid fa-triangle-exclamation" style="color:#ea580c;"></i> Blocked Flag: Waiting client Cloudflare DNS access</small>
+                                </div>
+                                <span class="ind-task-pill pill-amber">Blocked</span>
+                            </div>
+                        </div>
+
+                        <div class="ind-mockup-foot">
+                            <span><i class="fa-solid fa-arrows-spin" style="color:#2563eb;"></i> Daily 9:30 AM Server &amp; Backup Check Active</span>
+                            <strong>Zero Per-Seat Tax</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Strip -->
+        <section class="ind-trust-bar">
+            <div class="container ind-trust-grid">
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-users"></i>
+                    <div>
+                        <strong>Multi-Assignee Dev Tickets</strong>
+                        <span>Frontend, Backend &amp; QA together</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <div>
+                        <strong>&lt;24h &amp; &lt;4h Release Radar</strong>
+                        <span>Catch sprint slippage early</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-stopwatch"></i>
+                    <div>
+                        <strong>Built-In Task Timer &amp; Logs</strong>
+                        <span>Track actual dev hours effortlessly</span>
+                    </div>
+                </div>
+                <div class="ind-trust-item">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                    <div>
+                        <strong>Flat Team Plans in &#8377;</strong>
+                        <span>No expensive dollar per-seat bills</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Old Way vs TVA -->
+        <section class="ind-pain-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-arrows-left-right"></i> Why IT Teams Switch to TVA</div>
+                    <h2 class="section-title">Skip Bloated Boards &amp; Endless <em class="serif-accent">Slack / Chat Pings</em></h2>
+                    <p class="section-desc">Keep client software builds, internal SaaS modules, QA testing queues, and daily DevOps checks organized with zero setup friction.</p>
+                </div>
+
+                <div class="ind-pain-grid">
+                    <div class="ind-compare-card">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-xmark" style="color:#ef4444;"></i> Bloated Tools or Scattered Chats</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Developers spend more time configuring complex boards and fields than shipping working code.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Bug screenshots, API payloads, and staging URLs get buried in endless chat threads.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Code moves to &ldquo;Done&rdquo; without QA testing proof or Lead verification, causing Friday release hotfixes.</li>
+                            <li><i class="fa-solid fa-xmark" style="color:#ef4444;"></i> Dollar per-user SaaS pricing spikes sharply every time you onboard new devs, testers, or interns.</li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-compare-card is-tva">
+                        <div class="ind-compare-head"><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Crisp Execution Inside TVA</div>
+                        <ul class="ind-compare-list">
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Set up product, module, or client delivery boards in 5 minutes across Web, Windows (.EXE), and Android (.APK).</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Every ticket has its own focused developer + QA group chat thread, file attachments, and built-in work timer.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Devs forward completed work directly to QA with handover logs; Tech Leads Verify or Unverify bugs with 1 click.</li>
+                            <li><i class="fa-solid fa-check" style="color:#10b981;"></i> Flat &#8377; team pricing &mdash; free forever up to 10 team members with transparent Reliability Scoring (0&ndash;1000).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6 IT Workflows -->
+        <section id="workflows" class="ind-workflows-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-gears"></i> Built-In Engineering Workflows</div>
+                    <h2 class="section-title">Everything Tech Teams Need to Ship <em class="serif-accent">Clean Releases</em></h2>
+                    <p class="section-desc">Built on real capabilities running inside TVA today for software houses, product teams, IT support desks, and app studios.</p>
+                </div>
+
+                <div class="ind-workflows-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#f0f9ff;color:#0284c7;"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>Module &amp; Client Delivery Boards</h3>
+                        <p>Organize separate projects per SaaS module, mobile app build, or client IT contract. Assign backend, frontend, and QA jointly on one feature task.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-code-compare"></i></div>
+                        <h3>Dev &rarr; QA Handover &amp; Verify Gate</h3>
+                        <p>Developers forward fixes to QA/Testing with release notes. Tech Leads or QA Managers Verify tested builds or Unverify reopened bugs cleanly.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-arrows-spin"></i></div>
+                        <h3>DevOps &amp; Standup Routines</h3>
+                        <p>Automate daily morning server uptime checks, DB backup verification, error-log reviews, and Friday staging deployment checklists via Recurring Routines.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#fff7ed;color:#ea580c;"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3>Dependency &amp; Blocker Radar</h3>
+                        <p>Devs tap &ldquo;I am Blocked&rdquo; when awaiting third-party API keys, client staging access, or UI specs. Automatic &lt;24h and &lt;4h alerts flag at-risk tasks early.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                        <h3>Task Timer, Chat &amp; AI Assistant</h3>
+                        <p>Log active work duration with the built-in task timer, discuss edge cases in task group chat, or assign bug fixes via Voice/Chat AI in seconds.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background:#ecfdf5;color:#059669;"><i class="fa-solid fa-award"></i></div>
+                        <h3>Reliability Score &amp; Sprint Excel Exports</h3>
+                        <p>Measure engineering consistency with TVA Reliability Score (0&ndash;1000) and export 5-way filtered sprint or client-billing sheets to Excel (.xlsx).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5-Min Blueprint & Role Matrix -->
+        <section id="blueprint" class="ind-blueprint-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-stopwatch"></i> Ready in 5 Minutes</div>
+                    <h2 class="section-title">How to Structure Your IT Team Inside <em class="serif-accent">TVA</em></h2>
+                    <p class="section-desc">Copy this clean engineering setup when launching your workspace.</p>
+                </div>
+
+                <div class="ind-blueprint-grid">
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 1 &middot; PROJECT BOARDS</span>
+                        <h3>1 Board per Product / Client</h3>
+                        <p>Keep client IT builds, core platform sprints, and support tickets cleanly separated.</p>
+                        <ul class="ind-template-list">
+                            <li><span>SaaS Core API &amp; Backend</span> <span class="mono-tag">Engineering</span></li>
+                            <li><span>Web &amp; Mobile App Frontend</span> <span class="mono-tag">UI Sprint</span></li>
+                            <li><span>QA Regression &amp; Bug Triage</span> <span class="mono-tag">Testing</span></li>
+                            <li><span>DevOps, Cloud &amp; Production Ops</span> <span class="mono-tag">Infra</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 2 &middot; OPS ROUTINES</span>
+                        <h3>Automate Engineering Hygiene</h3>
+                        <p>Never let backups, server checks, or dependency updates get skipped during busy sprints.</p>
+                        <ul class="ind-template-list">
+                            <li><span>9:30 AM Production Health &amp; Logs Check</span> <span class="mono-tag">Daily</span></li>
+                            <li><span>11:00 AM Daily Standup Task Review</span> <span class="mono-tag">Mon&ndash;Sat</span></li>
+                            <li><span>Wed 4:00 PM DB Backup Restore Test</span> <span class="mono-tag">Weekly</span></li>
+                            <li><span>Fri 5:00 PM Release &amp; Hotfix Sign-Off</span> <span class="mono-tag">Weekly</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="ind-blueprint-card">
+                        <span class="ind-blueprint-step">STEP 3 &middot; DELIVERY TRAIL</span>
+                        <h3>Timer, Logs &amp; Client Reports</h3>
+                        <p>Every sprint ticket captures specs, time spent, blockers, and QA verification.</p>
+                        <ul class="ind-template-list">
+                            <li><span>Attach Bug Screenshots &amp; API Specs</span> <span class="mono-tag">In-Task</span></li>
+                            <li><span>Built-In Work Timer &amp; Custom Alerts</span> <span class="mono-tag">Tracked</span></li>
+                            <li><span>Forward: Developer &rarr; QA Verify</span> <span class="mono-tag">Handover</span></li>
+                            <li><span>Export Monthly Client Hours Sheet</span> <span class="mono-tag">.XLSX</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ind-role-grid">
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Admin Tier</div>
+                        <h4>CTO / Engineering Founder</h4>
+                        <p>Full visibility across all client projects and product sprints, Reliability Score (0&ndash;1000) insights, blocker escalation alerts, and Excel client reports.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Manager Tier</div>
+                        <h4>Tech Lead / QA / Project Manager</h4>
+                        <p>Assign multi-member feature tickets, manage Dev &rarr; QA forwarding, Verify tested releases or Unverify bugs, and download project reports.</p>
+                    </div>
+                    <div class="ind-role-card">
+                        <div class="ind-role-badge">Staff Tier</div>
+                        <h4>Developers, QA &amp; Support Engineers</h4>
+                        <p>Distraction-free daily queue on Web or Windows (.EXE), timer tracking, task chat, 1-tap &ldquo;I am Blocked&rdquo; alerts, and personal Reliability Score.</p>
+                    </div>
+                </div>
+
+                <div class="ind-pricing-banner">
+                    <div class="ind-pricing-copy">
+                        <h3>Flat &#8377; Pricing for Your Whole Tech Team</h3>
+                        <p>Start Free Forever with up to 10 developers &amp; testers. Upgrade to Pro (25 team members at &#8377;2,999/mo) or Enterprise without dollar per-seat surprises.</p>
+                        <div class="ind-pricing-pills">
+                            <span><i class="fa-solid fa-check"></i> Free Forever (10 Users)</span>
+                            <span><i class="fa-solid fa-check"></i> Windows .EXE + Web + Android .APK</span>
+                            <span><i class="fa-solid fa-check"></i> AI Voice &amp; Chat Assistant Included</span>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <button onclick="openOrgRegisterModal()" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Get Your Org Free</button>
+                        <a href="/#pricing" class="btn btn-secondary"><i class="fa-solid fa-tags"></i> See Full Plans</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge"><i class="fa-solid fa-circle-question"></i> IT &amp; Software FAQ</div>
+                    <h2 class="section-title">Questions Tech Leads <em class="serif-accent">Ask Us</em></h2>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">Can developers forward tasks directly to QA for testing sign-off? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes! Developers forward completed tickets to QA with handover notes, and QA/Tech Leads use Verify or Unverify so unverified code never gets marked done prematurely.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can multiple engineers work on the same feature or bug ticket? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes &mdash; TVA supports multi-assignee tickets (e.g., Backend + Frontend + QA on one feature) with per-member status updates and a shared task comment thread.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How do we track time spent or export client delivery reports? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Each task includes a built-in work timer, and Admins/Managers can export filtered multi-sheet Excel (.xlsx) reports by project, developer, priority, status, and date range.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Is our client project data isolated if we manage multiple teams? <i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer">Yes. TVA uses strict multi-tenant organization isolation across database queries, AI Assistant context, Excel exports, and Role-Based Access Control (Admin, Manager, Employee).</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cross-Industry Switcher -->
+        <section class="ind-switcher-section">
+            <div class="container">
+                <div class="section-header" style="margin-bottom:0;">
+                    <div class="badge"><i class="fa-solid fa-compass"></i> Explore Other Fields</div>
+                    <h2 class="section-title" style="font-size:32px;">Built for Every Type of <em class="serif-accent">Indian Team</em></h2>
+                </div>
+                <div class="ind-switcher-grid">
+                    <a href="/agencies" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-bullhorn" style="color:#2563eb;"></i> Agencies</strong>
+                        <span>Client boards, QC handovers &amp; flat team pricing</span>
+                    </a>
+                    <a href="/ca-firms" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-file-invoice-dollar" style="color:#4f46e5;"></i> CA &amp; CS Firms</strong>
+                        <span>GST, ITR, TDS &amp; ROC templates + client tracking</span>
+                    </a>
+                    <a href="/construction" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-helmet-safety" style="color:#ea580c;"></i> Construction</strong>
+                        <span>Site checklists, photo proof &amp; supervisor logs</span>
+                    </a>
+                    <a href="/schools-clinics" class="ind-switcher-card">
+                        <strong><i class="fa-solid fa-hospital-user" style="color:#059669;"></i> Schools &amp; Clinics</strong>
+                        <span>Daily staff duties in Hindi &amp; English without registers</span>
+                    </a>
+                    <a href="/it" class="ind-switcher-card active">
+                        <strong><i class="fa-solid fa-laptop-code" style="color:#0284c7;"></i> IT &amp; Software</strong>
+                        <span>Sprint boards, Dev &rarr; QA verify &amp; release tracking</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo" style="margin-bottom: 12px; display: inline-block;">
+                        <img src="/tva-logo.png" alt="TVA Logo" class="logo-img" style="height: 64px; max-height: 72px; width: auto; max-width: 220px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.08)); background: transparent !important;">
+                    </a>
+                    <p>Next-generation SaaS platform for project management, daily routine automation, and enterprise team orchestration.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="/#features">Features</a></li>
+                        <li><a href="/#downloads">Download .EXE</a></li>
+                        <li><a href="/#downloads">Download .APK</a></li>
+                        <li><a href="/#pricing">Pricing Plans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="/agencies">Agencies</a></li>
+                        <li><a href="/ca-firms">CA &amp; CS Firms</a></li>
+                        <li><a href="/construction">Construction</a></li>
+                        <li><a href="/schools-clinics">Schools &amp; Clinics</a></li>
+                        <li><a href="/it">IT &amp; Software</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ &amp; Docs</a></li>
+                        <li><a href="https://app.tvatask.com" target="_blank"><i class="fa-solid fa-globe"></i> Live Web App</a></li>
+                        <li><a href="javascript:void(0)" onclick="showCustomAlert('Release Notes', 'TVA Version 2.4.0 Features:\n• Admin Multi-Filter Custom Excel Generator\n• Manager Project-Scoped Report Exporting\n• Multi-tenant Organization Architecture\n• AI Task Assistant with Voice (Groq Whisper)\n• Automated Daily Routine Schedules\n• Native Windows (.EXE) &amp; Android (.APK) Support', 'info')"><i class="fa-solid fa-code-branch"></i> Release Notes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="mailto:help@tvatask.com"><i class="fa-solid fa-envelope"></i> help@tvatask.com</a></li>
+                        <li><a href="tel:+917016054709"><i class="fa-solid fa-phone"></i> +91 70160 54709</a></li>
+                        <li><a href="javascript:void(0)" onclick="openPrivacyModal()"><i class="fa-solid fa-shield-halved"></i> Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" onclick="openTermsModal()"><i class="fa-solid fa-file-contract"></i> Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TVA SaaS Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Modals -->
+    <div class="modal-overlay" id="download-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div style="font-size: 40px; margin-bottom: 12px; color: #2563eb;"><i class="fa-solid fa-box-open"></i></div>
+            <h3 id="modal-platform-title" style="margin-bottom: 8px;">TVA Installer</h3>
+            <p id="modal-platform-desc" style="font-size: 14px; color: #64748b; margin-bottom: 24px;">Preparing package for download...</p>
+            <button id="confirm-download-btn" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-download"></i> Start Download</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="org-register-modal">
+        <div class="modal-content modal-lg">
+            <button class="modal-close" onclick="closeOrgRegisterModal()">&times;</button>
+            <div class="modal-header-badge"><i class="fa-solid fa-building-user"></i> Organization Onboarding</div>
+            <h3 style="margin-bottom: 6px; font-size: 22px;">Get Your Own Organization</h3>
+            <p style="font-size: 13.5px; color: #64748b; margin-bottom: 20px;">Complete 2 simple sections to provision your IT company workspace &amp; admin account.</p>
+
+            <div class="form-stepper">
+                <div class="step-item active" id="step-indicator-1"><div class="step-num">1</div><span>Personal Info</span></div>
+                <div class="step-line" id="step-line-1"></div>
+                <div class="step-item" id="step-indicator-2"><div class="step-num">2</div><span>Organization &amp; Admin</span></div>
+            </div>
+
+            <form id="org-register-form" onsubmit="handleOrgRegisterSubmit(event)">
+                <div class="form-section active" id="form-section-1">
+                    <div class="section-title-sm"><i class="fa-solid fa-user"></i> Section 1: Administrator Personal Info</div>
+                    <div class="form-row">
+                        <div class="form-group"><label>First Name <span class="required">*</span></label><input type="text" id="reg-fname" class="form-control" placeholder="e.g. Rohan" required></div>
+                        <div class="form-group"><label>Last Name <span class="required">*</span></label><input type="text" id="reg-lname" class="form-control" placeholder="e.g. Kulkarni" required></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Work Email Address <span class="required">*</span></label><input type="email" id="reg-email" class="form-control" placeholder="rohan@techcraft.in" required></div>
+                        <div class="form-group"><label>Mobile / Phone Number <span class="required">*</span></label><input type="tel" id="reg-phone" class="form-control" placeholder="+91 9876543210" required></div>
+                    </div>
+                    <div class="form-group"><label>Designation / Role in Company <span class="required">*</span></label><input type="text" id="reg-designation" class="form-control" placeholder="e.g. CTO / Engineering Director" required></div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="closeOrgRegisterModal()">Cancel</button>
+                        <button type="button" class="btn btn-primary" onclick="goToStep(2)">Next: Organization Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="form-section" id="form-section-2">
+                    <div class="section-title-sm"><i class="fa-solid fa-building"></i> Section 2: Company &amp; Admin Credentials</div>
+                    <div class="form-group"><label>IT Company / Team Name <span class="required">*</span></label><input type="text" id="reg-orgname" class="form-control" placeholder="e.g. TechCraft Labs" oninput="updateAdminSuggestion()" required></div>
+                    <div class="form-group">
+                        <label>Organization Admin ID (Email/Username) <span class="required">*</span></label>
+                        <input type="text" id="reg-adminid" class="form-control" placeholder="e.g. admin@techcraft" required>
+                        <div class="suggestion-hint" id="adminid-suggestion"><i class="fa-solid fa-lightbulb" style="color:#f59e0b;"></i> Suggestion: Add <strong>@companyname</strong> (e.g., <span id="suggested-format">admin@company</span>)</div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Admin Account Password <span class="required">*</span></label><input type="password" id="reg-password" class="form-control" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Confirm Password <span class="required">*</span></label><input type="password" id="reg-cpassword" class="form-control" placeholder="••••••••" required></div>
+                    </div>
+                    <div class="modal-footer-btns">
+                        <button type="button" class="btn btn-secondary" onclick="goToStep(1)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                        <button type="submit" id="btn-submit-org" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Register &amp; Create Org</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="custom-alert-modal" style="z-index: 2000;">
+        <div class="modal-content modal-sm" style="text-align: center;">
+            <div id="alert-icon" style="font-size: 48px; margin-bottom: 12px; color: #ef4444;"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <h3 id="alert-title" style="margin-bottom: 8px; font-size: 20px;">Notice</h3>
+            <p id="alert-message" style="font-size: 14px; color: #475569; margin-bottom: 24px; line-height: 1.6;">Something went wrong.</p>
+            <button class="btn btn-primary" onclick="closeCustomAlert()" style="width: 100%;"><i class="fa-solid fa-check"></i> Understood</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="org-success-modal" style="z-index: 1900;">
+        <div class="modal-content modal-md" style="text-align: center;">
+            <div style="font-size: 56px; margin-bottom: 12px; color: #10b981;"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 style="margin-bottom: 6px; font-size: 24px; color: #0f172a;">Organization Provisioned!</h3>
+            <p style="font-size: 14px; color: #64748b; margin-bottom: 20px;">Your dedicated organization tenant and admin account are ready.</p>
+            <div class="success-details-card">
+                <div class="succ-row"><span>Organization Name:</span> <strong id="succ-org-name">My Company</strong></div>
+                <div class="succ-row"><span>Admin ID:</span> <strong id="succ-admin-id">admin@mycompany</strong></div>
+                <div class="succ-row"><span>Status:</span> <span class="succ-badge"><i class="fa-solid fa-circle"></i> Active &amp; Ready</span></div>
+            </div>
+            <div class="success-actions-grid">
+                <a href="https://app.tvatask.com" target="_blank" class="btn btn-primary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-solid fa-globe"></i> Launch Web Platform</a>
+                <button onclick="triggerDownloadModal('exe')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-brands fa-windows"></i> Windows (.EXE)</button>
+                <button onclick="triggerDownloadModal('apk')" class="btn btn-secondary" style="padding: 12px 18px; font-size: 14px;"><i class="fa-brands fa-android"></i> Android (.APK)</button>
+            </div>
+            <button onclick="closeOrgSuccessModal()" class="btn-text-close">Close Window</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="privacy-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closePrivacyModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div><h3>Privacy Policy</h3><p class="legal-badge"><i class="fa-solid fa-shield-halved"></i> TVA SaaS Platform</p></div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section"><h4>1. Information We Collect</h4><p>We collect account details, task &amp; project data, routine logs, and security audit logs strictly to deliver platform services.</p></section>
+                <section class="legal-section"><h4>2. Multi-Tenant Isolation &amp; Security</h4><p>Each organization runs with isolated tenant scoping, Bcrypt password hashing, and Role-Based Access Control (Admin, Manager, Employee).</p></section>
+                <section class="legal-section"><h4>3. Contact Us</h4><div class="legal-contact-card"><div><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:help@tvatask.com">help@tvatask.com</a></div><div><i class="fa-solid fa-phone"></i> Phone: +91 70160 54709</div></div></section>
+            </div>
+            <div class="legal-modal-footer"><button class="btn btn-primary" onclick="closePrivacyModal()"><i class="fa-solid fa-check"></i> I Understand &amp; Agree</button></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="terms-modal" style="z-index: 2000;">
+        <div class="modal-content modal-lg legal-modal-content">
+            <button class="modal-close" onclick="closeTermsModal()">&times;</button>
+            <div class="legal-modal-header">
+                <div class="legal-icon" style="background: rgba(99, 102, 241, 0.1); color: #6366f1;"><i class="fa-solid fa-file-contract"></i></div>
+                <div><h3>Terms of Service</h3><p class="legal-badge"><i class="fa-solid fa-file-contract"></i> TVA Platform Agreement</p></div>
+            </div>
+            <div class="legal-modal-body">
+                <section class="legal-section"><h4>1. Acceptance &amp; Subscription</h4><p>By accessing TVA via Web, Windows (.EXE), or Android (.APK), you agree to these Terms of Service governed by the laws of India.</p></section>
+            </div>
+            <div class="legal-modal-footer"><button class="btn btn-primary" onclick="closeTermsModal()"><i class="fa-solid fa-check"></i> Accept Terms</button></div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

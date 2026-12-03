@@ -3419,9 +3419,18 @@ a {
 
 .industries-hub-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 22px;
     margin-top: 26px;
+}
+
+.industries-hub-grid .industry-hub-card {
+    grid-column: span 2;
+}
+
+.industries-hub-grid .industry-hub-card:nth-child(1),
+.industries-hub-grid .industry-hub-card:nth-child(2) {
+    grid-column: span 3;
 }
 
 .industry-hub-card {
@@ -4043,7 +4052,7 @@ a {
 
 .ind-switcher-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 14px;
     margin-top: 26px;
 }
@@ -4090,6 +4099,12 @@ a {
     .ind-blueprint-grid,
     .ind-role-grid {
         grid-template-columns: 1fr;
+    }
+
+    .industries-hub-grid .industry-hub-card,
+    .industries-hub-grid .industry-hub-card:nth-child(1),
+    .industries-hub-grid .industry-hub-card:nth-child(2) {
+        grid-column: auto;
     }
 
     .ind-trust-grid,

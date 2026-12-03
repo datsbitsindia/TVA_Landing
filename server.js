@@ -401,7 +401,9 @@ const server = http.createServer(async (req, res) => {
         '/agencies': 'agencies.html',
         '/ca-firms': 'ca-firms.html',
         '/construction': 'construction.html',
-        '/schools-clinics': 'schools-clinics.html'
+        '/schools-clinics': 'schools-clinics.html',
+        '/it': 'it.html',
+        '/it-companies': 'it.html'
     };
 
     const normalizedPath = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
