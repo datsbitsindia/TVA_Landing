@@ -95,13 +95,15 @@ em, .serif-accent, .ai-gradient-text, .roi-gradient-text {
     font-style: italic;
     font-weight: 400;
     font-size: 1.08em;
+    line-height: 1.24;
     letter-spacing: -0.015em;
     background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #4f46e5 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     display: inline-block;
-    padding-right: 0.05em;
+    padding: 0.04em 0.08em 0.18em 0.02em;
+    margin: -0.04em 0 -0.18em 0;
 }
 
 .badge, .logo-tag, code, pre, .mock-sidebar-item, .mockup-window-title {
@@ -336,7 +338,7 @@ a {
     letter-spacing: -0.045em;
     font-weight: 500;
     color: #0f172a;
-    line-height: 0.96;
+    line-height: 1.06;
 }
 
 .hero-subtitle {
@@ -957,7 +959,7 @@ a {
     color: #0f172a;
     letter-spacing: -0.04em;
     font-weight: 500;
-    line-height: 1.05;
+    line-height: 1.1;
 }
 
 .section-desc {
@@ -3565,7 +3567,7 @@ a {
 .ind-hero-title {
     font-size: clamp(36px, 4.3vw, 54px);
     font-weight: 500;
-    line-height: 1.07;
+    line-height: 1.1;
     letter-spacing: -0.04em;
     color: var(--text-heading);
     margin-bottom: 18px;
